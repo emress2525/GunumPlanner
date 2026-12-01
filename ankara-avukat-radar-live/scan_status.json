@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-11-30T15:34:34.011296",
+  "generated_at": "2026-12-01T22:44:05.083126",
   "sources": [
     {
       "name": "Ankara Ticaret Odası",
       "ok": true,
       "events": 0,
-      "ms": 1527
+      "ms": 1284
     },
     {
       "name": "Ankara Barosu",
       "ok": true,
       "events": 0,
-      "ms": 1233
+      "ms": 1361
     },
     {
       "name": "Ankara Kalkınma Ajansı",
       "ok": true,
       "events": 0,
-      "ms": 9341
+      "ms": 12644
     },
     {
       "name": "Ankara Sanayi Odası",
       "ok": true,
-      "events": 5,
-      "ms": 7787
+      "events": 6,
+      "ms": 8424
     },
     {
       "name": "Bilkent CYBERPARK",
       "ok": false,
       "events": 0,
       "error": "SSLError: HTTPSConnectionPool(host='www.cyberpark.com.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
-      "ms": 408
+      "ms": 538
     },
     {
       "name": "OSTİM OSB",
       "ok": true,
       "events": 0,
-      "ms": 5360
+      "ms": 6206
     }
   ],
-  "fresh_event_count": 5,
-  "event_count": 34
+  "fresh_event_count": 6,
+  "event_count": 35
 }
