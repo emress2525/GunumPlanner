@@ -1,61 +1,63 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T22:44:05",
-  "event_count": 35,
+  "generated_at": "2026-12-03T03:53:59",
+  "event_count": 36,
   "sources": [
     {
       "name": "Ankara Ticaret Odası",
       "ok": true,
       "events": 0,
-      "ms": 1284
+      "ms": 1617
     },
     {
       "name": "Ankara Barosu",
       "ok": true,
       "events": 0,
-      "ms": 1361
+      "ms": 1273
     },
     {
       "name": "Ankara Kalkınma Ajansı",
-      "ok": true,
+      "ok": false,
       "events": 0,
-      "ms": 12644
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='ankaraka.org.tr', port=443): Max retries exceeded with url: /etkinlikler (Caused by ConnectTimeoutError(<HTTPSConnection(host='ankaraka.org.tr', port=443) at 0x7572d468a210>, 'Connection to ankaraka.org.tr timed out. (connect timeout=18)'))",
+      "ms": 18389
     },
     {
       "name": "Ankara Sanayi Odası",
       "ok": true,
-      "events": 6,
-      "ms": 8424
+      "events": 8,
+      "ms": 8795
     },
     {
       "name": "Bilkent CYBERPARK",
       "ok": false,
       "events": 0,
-      "error": "SSLError: HTTPSConnectionPool(host='www.cyberpark.com.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
-      "ms": 538
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cyberpark.com.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cyberpark.com.tr', port=443) at 0x7572d418d1c0>, 'Connection to www.cyberpark.com.tr timed out. (connect timeout=18)'))",
+      "ms": 18148
     },
     {
       "name": "OSTİM OSB",
-      "ok": true,
+      "ok": false,
       "events": 0,
-      "ms": 6206
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='ostim.org.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ostim.org.tr', port=443) at 0x7572d418d910>, 'Connection to ostim.org.tr timed out. (connect timeout=18)'))",
+      "ms": 18422
     }
   ],
   "events": [
     {
-      "id": "6856c1e810ea006e",
-      "title": "KAMU İHALE MEVZUATI DEĞİŞİKLİK TASLAKLARINA İLİŞKİN GÖRÜŞ TALEBİ HK.",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN KAMU İHALE MEVZUATI DEĞİŞİKLİK TASLAKLARINA İLİŞKİN GÖRÜŞ TALEBİ HK. Ana Sayfa Duyurular KAMU İHALE MEVZUATI DEĞİŞİKLİK TASLAKLARINA İLİŞKİN GÖRÜŞ TALEBİ HK. 2026-11-30 00:00:00 İşareti : 05/5000-3597 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliğinden (TOBB) Odamıza iletilen 27.11.2026 tarihli ve E.4582 sayılı yazıda, Kamu İhale Kurumu tarafından kamu ihale süreçlerinde ihtiyaç duyulan hususlara yönelik olarak hazırlanan mevzuat değişikliği taslakları hakkında görüş ve değerlendirmelerin talep edildiği bildirilmektedir. Bu kapsamda, 4734 sayılı Kamu İhale Kanununun 53'üncü maddesi uyarınca Kamu İhale Kurumu tarafından hazırlanan; • Hizmet Alımı İhaleleri Uygulama Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik Taslağı, • Kamu Alımlarının Elektronik",
-      "starts_at": "2026-12-02T00:00:00",
-      "ends_at": "2026-12-02T02:00:00",
-      "venue": "TOBB",
-      "district": "Söğütözü",
+      "id": "0078cfc2f53d4816",
+      "title": "ASO’NUN 63. KURULUŞ YILINDA SANAYİNİN YILDIZLARINA 26 ÖDÜL",
+      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO’NUN 63. KURULUŞ YILINDA SANAYİNİN YILDIZLARINA 26 ÖDÜL ANKARA SANAYİ ODASI BAŞKANI SEYİT ARDIÇ, 2026 YILI ÜÇÜNCÜ ÇEYREK BÜYÜME RAKAMLARINI DEĞERLENDİRDİ ASO BAŞKANI SEYİT ARDIÇ, ABD’NİN YENİ TARİFE ÖNERİSİNİ DEĞERLENDİRDİ ANKARA SANAYİ ODASI KASIM AYI MECLİS TOPLANTISI YAPILDI ASO, ANKARA MOBİLYASINI DÜNYA PAZARLARIYLA BULUŞTURDU ASO, SANAYİNİN DÖNÜŞÜM GÜNDEMİNİ COP31’E TAŞIDI ASO AİLESİ’NİN 63. KURULUŞ YIL DÖNÜMÜNDE İLK ADRESİ ANITKABİR ASO’DAN COP31’DE ÇİN İLE İŞ BİRLİĞİ ASO’NUN KONUĞU TÜRKİYE MÜTEAHHİTLER BİRLİĞİ ASO’DA TURQUALITY® UZMANI EĞİTİM PROGRAMI 1 2 3 4 5 6 7 8 9 10 TÜMÜ Geri İleri SEYİT ARDIÇ YÖNETİM KURULU BAŞKANI Özgeçmiş Meclis Konuşmaları YAYINLARIMIZ ASO MEDYA BASINDA ASO ÖDÜL TÖRENİ 63. Kuruluş Yılı Ödülleri Başvuru ASO-İLTEK İllerin Teknolojik Gelişmişlik E",
+      "starts_at": "2026-12-03T09:00:00",
+      "ends_at": "2026-12-03T11:00:00",
+      "venue": "Çevrim içi",
+      "district": "Çevrim içi",
       "city": "Ankara",
-      "online": false,
+      "online": true,
       "free": true,
       "organizer": "Ankara Sanayi Odası",
       "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/post/kamu-ihale-mevzuati-degisiklik-taslaklarina-iliskin-gorus-talebi-hk-8042",
+      "source_url": "https://www.aso.org.tr/",
       "verified": true,
       "source_confidence": 99,
       "categories": [
@@ -63,8 +65,8 @@
         "sanayi",
         "dış ticaret",
         "teknoloji",
-        "insan kaynakları",
-        "hukuk"
+        "gayrimenkul",
+        "insan kaynakları"
       ],
       "audience": [
         "startup kurucuları",
@@ -84,57 +86,9 @@
         "Tahsilat",
         "Uluslararası ticaret",
         "Yazılım sözleşmeleri",
-        "Mesleki gelişim",
-        "Uyuşmazlık çözümü"
-      ],
-      "networking_score": 90,
-      "decision_maker_score": 94,
-      "professional_development_score": 88,
-      "corporate_opportunity_score": 98
-    },
-    {
-      "id": "afe8fd1d7796dcae",
-      "title": "KOSGEB – YEŞİL SANAYİ DESTEK PROGRAMI BİLGİLENDİRME TOPLANTISI (ÇEVRİM İÇİ)",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN KOSGEB – YEŞİL SANAYİ DESTEK PROGRAMI BİLGİLENDİRME TOPLANTISI (ÇEVRİM İÇİ) Ana Sayfa Duyurular KOSGEB – YEŞİL SANAYİ DESTEK PROGRAMI BİLGİLENDİRME TOPLANTISI (ÇEVRİM İÇİ) 2026-11-24 14:08:00 İşareti : 12/5000-3493 İrtibat: gym@aso.org.tr Sayın Üyemiz, Ankara Sanayi Odası ile KOSGEB iş birliğinde düzenlenecek olan \"KOSGEB Yeşil Sanayi Destek Programı Bilgilendirme Toplantısı\" , 3 Aralık 2026 Perşembe günü 14.00–16.00 saatleri arasında çevrim içi olarak Zoom üzerinden, KOSGEB KOBİ Uzmanı Dr. Hüseyin ŞEN tarafından gerçekleştirilecektir. Toplantıda, imalat sektöründeki KOBİ'lerin yeşil dönüşüm ve kaynak verimliliği yatırımlarını desteklemeyi amaçlayan \"2026-01 Sanayide Temiz ve Döngüsel Ekonomi Proje Teklif Çağrısı\" hakkında bilgilendirme yapılacaktır. Proje başına 7 milyon TL'ye ka",
-      "starts_at": "2026-12-02T14:00:00",
-      "ends_at": "2026-12-02T16:00:00",
-      "venue": "Çevrim içi",
-      "district": "Çevrim içi",
-      "city": "Ankara",
-      "online": true,
-      "free": true,
-      "organizer": "Ankara Sanayi Odası",
-      "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/post/kosgeb-yesil-sanayi-destek-programi-bilgilendirme-toplantisi-cevrim-ici-8023",
-      "verified": true,
-      "source_confidence": 99,
-      "categories": [
-        "yatırım",
-        "startup",
-        "sanayi",
-        "dış ticaret",
-        "teknoloji",
-        "insan kaynakları"
-      ],
-      "audience": [
-        "startup kurucuları",
-        "şirket sahipleri",
-        "sanayiciler",
-        "ihracatçılar",
-        "insan kaynakları profesyonelleri"
-      ],
-      "legal_needs": [
-        "Yatırım sözleşmeleri",
-        "Şirketler hukuku",
-        "Pay sahipleri sözleşmeleri",
-        "KVKK",
-        "Fikri mülkiyet",
-        "Ticaret hukuku",
-        "Sözleşmeler",
-        "İş hukuku",
-        "Tahsilat",
-        "Uluslararası ticaret",
-        "Yazılım sözleşmeleri"
+        "Gayrimenkul hukuku",
+        "İnşaat hukuku",
+        "Eser sözleşmeleri"
       ],
       "networking_score": 97,
       "decision_maker_score": 98,
@@ -142,19 +96,19 @@
       "corporate_opportunity_score": 98
     },
     {
-      "id": "cbd386a023913213",
-      "title": "TÜRKİYE - İRAN GÜMRÜK İDARESİ BAŞKANLARI 11. TOPLANTISI",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN TÜRKİYE - İRAN GÜMRÜK İDARESİ BAŞKANLARI 11. TOPLANTISI Ana Sayfa Duyurular TÜRKİYE - İRAN GÜMRÜK İDARESİ BAŞKANLARI 11. TOPLANTISI 2026-11-27 00:00:00 İşareti : 05/5000-3549 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden (TOBB) alınan bir yazıda, Ticaret Bakanlığı'nın yazısına atfen; Türkiye–İran Gümrük İdaresi Başkanları (GİB) 11. Dönem Toplantısı'nın 2026 yılı Aralık ayında Ankara'da gerçekleştirileceği belirtilerek, toplantıda gündeme getirilebilmesinde fayda görülen konuları ihtiva eden bilgi notu ve gündem maddesi önerileri talep edilmiştir. Bu itibarla, mezkur talebe dair görüş, öneri ve değerlendirmelerinizin 3 Aralık 2026 tarihine kadar Odamızın dim@aso.org.tr e-posta adresine iletilmesi hususunu bilgilerinize sunarız. Saygılarımızla, Ankara",
-      "starts_at": "2026-12-03T00:00:00",
-      "ends_at": "2026-12-03T02:00:00",
-      "venue": "TOBB",
-      "district": "Söğütözü",
+      "id": "68a29c2bb6191be6",
+      "title": "Kurumsal Sürdürülebilirlik Raporlaması Uzmanlığı Eğitimi",
+      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN Kurumsal Sürdürülebilirlik Raporlaması Uzmanlığı Eğitimi Ana Sayfa Etkinlikler Kurumsal Sürdürülebilirlik Raporlaması Uzmanlığı Eğitimi ETKİNLİK TÜRÜ EĞİTİM BAŞLANGIÇ TARİHİ 2026-12-03 09:00:00 BİTİŞ TARİHİ 2026-12-05 06:00:00 FORM Bu etkinliğe ait forma ulaşmak için tıklayınız . KURUMSAL YAPI Aso'nun Tarihçesi Kalite Politikamız Harç Tarifesi Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programları Organizasyon Şeması Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo ASO Kurumsal İletişim Stratejisi BİRİMLER Genel Sekreterlik Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdür",
+      "starts_at": "2026-12-03T09:00:00",
+      "ends_at": "2026-12-03T11:00:00",
+      "venue": "Ankara Sanayi Odası",
+      "district": "Ankara",
       "city": "Ankara",
       "online": false,
       "free": true,
       "organizer": "Ankara Sanayi Odası",
       "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/post/turkiye-iran-gumruk-idaresi-baskanlari-11-toplantisi-8039",
+      "source_url": "https://www.aso.org.tr/event/kurumsal-surdurulebilirlik-raporlamasi-uzmanligi-egitimi-333",
       "verified": true,
       "source_confidence": 99,
       "categories": [
@@ -1462,6 +1416,56 @@
       "corporate_opportunity_score": 98
     },
     {
+      "id": "916f768dd2dc4942",
+      "title": "Duyurular",
+      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN Duyurular Ana Sayfa Duyurular DUYURULAR ULUSLARARASI İLAÇ FUARI VE KONFERANSI HK. Devamı 01.12.2026 DUYURULAR MWC BARCELONA 2027 FUARI Devamı 30.11.2026 DUYURULAR KAMU İHALE MEVZUATI DEĞİŞİKLİK TASLAKLARINA İLİŞKİN GÖRÜŞ TALEBİ HK. Devamı 30.11.2026 DUYURULAR 13. TÜRKMENİSTAN TÜRK İHRAÇ ÜRÜNLERİ FUARI, 2-4 ŞUBAT 2027, AŞKABAT Devamı 27.11.2026 DUYURULAR YENİ MAKİNE EMNİYETİ YÖNETMELİĞİ (2023/1230/AB) SEMİNERİ Devamı 27.11.2026 DUYURULAR TÜRKİYE - İRAN GÜMRÜK İDARESİ BAŞKANLARI 11. TOPLANTISI Devamı 27.11.2026 DUYURULAR GÜRCİSTAN TRANSİT GEÇİŞLERİNDE YENİ HİZMET BEDELİ UYGULAMASI Devamı 27.11.2026 DUYURULAR DENİZ VE HAVA ULAŞTIRMACILIĞINDA KULLANILAN EŞYA HK. Devamı 27.11.2026 DUYURULAR İŞYERİ TEHLİKE SINIFLARI KOMİSYON TOPLANTISI GÖRÜŞ TALEBİ Devamı 27.11.2026 DUYURULAR 50. BAĞDAT",
+      "starts_at": "2027-01-29T01:12:00",
+      "ends_at": "2027-01-29T03:12:00",
+      "venue": "Çevrim içi",
+      "district": "Çevrim içi",
+      "city": "Ankara",
+      "online": true,
+      "free": true,
+      "organizer": "Ankara Sanayi Odası",
+      "source_name": "Ankara Sanayi Odası",
+      "source_url": "https://www.aso.org.tr/duyurular",
+      "verified": true,
+      "source_confidence": 99,
+      "categories": [
+        "startup",
+        "sanayi",
+        "dış ticaret",
+        "teknoloji",
+        "insan kaynakları",
+        "hukuk"
+      ],
+      "audience": [
+        "startup kurucuları",
+        "sanayiciler",
+        "ihracatçılar",
+        "insan kaynakları profesyonelleri"
+      ],
+      "legal_needs": [
+        "Yatırım sözleşmeleri",
+        "Şirketler hukuku",
+        "Pay sahipleri sözleşmeleri",
+        "KVKK",
+        "Fikri mülkiyet",
+        "Ticaret hukuku",
+        "Sözleşmeler",
+        "İş hukuku",
+        "Tahsilat",
+        "Uluslararası ticaret",
+        "Yazılım sözleşmeleri",
+        "Mesleki gelişim",
+        "Uyuşmazlık çözümü"
+      ],
+      "networking_score": 90,
+      "decision_maker_score": 94,
+      "professional_development_score": 88,
+      "corporate_opportunity_score": 98
+    },
+    {
       "id": "b2af6c517687aa66",
       "title": "ASO BAŞKANI SEYİT ARDIÇ, ABD’NİN YENİ TARİFE ÖNERİSİNİ DEĞERLENDİRDİ",
       "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO BAŞKANI SEYİT ARDIÇ, ABD’NİN YENİ TARİFE ÖNERİSİNİ DEĞERLENDİRDİ ANKARA SANAYİ ODASI KASIM AYI MECLİS TOPLANTISI YAPILDI ASO, ANKARA MOBİLYASINI DÜNYA PAZARLARIYLA BULUŞTURDU ASO, SANAYİNİN DÖNÜŞÜM GÜNDEMİNİ COP31’E TAŞIDI ASO AİLESİ’NİN 63. KURULUŞ YIL DÖNÜMÜNDE İLK ADRESİ ANITKABİR ASO’DAN COP31’DE ÇİN İLE İŞ BİRLİĞİ ASO’NUN KONUĞU TÜRKİYE MÜTEAHHİTLER BİRLİĞİ ASO’DA TURQUALITY® UZMANI EĞİTİM PROGRAMI ASO VE TTGV’DEN COP31’E ORTAK ÇAĞRI: İKLİM HEDEFLERİNE İLERLERKEN TEKNOLOJİ VE KALKINMA FARKLARINI AZALTALIM ASO 2026 YILI 2. MESLEK KOMİTELERİ ORTAK TOPLANTISI YAPILDI ASO BAŞKANI ARDIÇ’TAN ÜRETİMİ, YATIRIMI VE İSTİHDAMI KORUMA ÇAĞRISI 1 2 3 4 5 6 7 8 9 10 TÜMÜ Geri İleri SEYİT ARDIÇ YÖNETİM KURULU BAŞKANI Özgeçmiş Meclis Konuşmaları YAYINLARIMIZ ASO MEDYA BASINDA ASO ÖDÜL TÖR",
@@ -1656,6 +1660,57 @@
       "networking_score": 90,
       "decision_maker_score": 94,
       "professional_development_score": 80,
+      "corporate_opportunity_score": 98
+    },
+    {
+      "id": "3c8757e9c5708d09",
+      "title": "ULUSLARARASI İLAÇ FUARI VE KONFERANSI HK.",
+      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ULUSLARARASI İLAÇ FUARI VE KONFERANSI HK. Ana Sayfa Duyurular ULUSLARARASI İLAÇ FUARI VE KONFERANSI HK. 2026-12-01 00:00:00 İşareti : 05/5000-3674 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden (TOBB) gelen yazıda, Ticaret Bakanlığının yazısına atfen, Irak Sağlık Bakanlığı tarafından 18-21 Nisan 2027 tarihleri arasında Bağdat'ta Uluslararası İlaç Fuarı ve Konferansı düzenleneceği bildirilmiştir. Söz konusu fuarın, kalite standartlarını öne çıkararak ilaç güvenliğini güçlendirmeyi ve yabancı ilaç şirketlerinin Irak sağlık sektörüne yatırım yapması için yeni iş birliği kanalları açmayı hedeflediği belirtilmiştir. Detaylı bilgi almak için https://www.goldenfalconfairs.net/ internet adresi ve +964 770 282 9999 / +964 790 175 5296 telefon numaraları üzeri",
+      "starts_at": "2027-04-21T00:00:00",
+      "ends_at": "2027-04-21T02:00:00",
+      "venue": "TOBB",
+      "district": "Söğütözü",
+      "city": "Ankara",
+      "online": false,
+      "free": true,
+      "organizer": "Ankara Sanayi Odası",
+      "source_name": "Ankara Sanayi Odası",
+      "source_url": "https://www.aso.org.tr/post/uluslararasi-ilac-fuari-ve-konferansi-hk-8048",
+      "verified": true,
+      "source_confidence": 99,
+      "categories": [
+        "yatırım",
+        "startup",
+        "sanayi",
+        "dış ticaret",
+        "teknoloji",
+        "sağlık",
+        "insan kaynakları"
+      ],
+      "audience": [
+        "yatırımcılar",
+        "startup kurucuları",
+        "sanayiciler",
+        "ihracatçılar",
+        "insan kaynakları profesyonelleri"
+      ],
+      "legal_needs": [
+        "Yatırım sözleşmeleri",
+        "Şirketler hukuku",
+        "Pay sahipleri sözleşmeleri",
+        "KVKK",
+        "Fikri mülkiyet",
+        "Ticaret hukuku",
+        "Sözleşmeler",
+        "İş hukuku",
+        "Tahsilat",
+        "Uluslararası ticaret",
+        "Yazılım sözleşmeleri",
+        "Sağlık hukuku"
+      ],
+      "networking_score": 98,
+      "decision_maker_score": 98,
+      "professional_development_score": 86,
       "corporate_opportunity_score": 98
     },
     {
