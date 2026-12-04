@@ -1,44 +1,42 @@
 {
-  "generated_at": "2026-12-03T03:53:59.248784",
+  "generated_at": "2026-12-04T05:17:12.159599",
   "sources": [
     {
       "name": "Ankara Ticaret Odası",
       "ok": true,
       "events": 0,
-      "ms": 1617
+      "ms": 2029
     },
     {
       "name": "Ankara Barosu",
       "ok": true,
       "events": 0,
-      "ms": 1273
+      "ms": 1740
     },
     {
       "name": "Ankara Kalkınma Ajansı",
-      "ok": false,
+      "ok": true,
       "events": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='ankaraka.org.tr', port=443): Max retries exceeded with url: /etkinlikler (Caused by ConnectTimeoutError(<HTTPSConnection(host='ankaraka.org.tr', port=443) at 0x7572d468a210>, 'Connection to ankaraka.org.tr timed out. (connect timeout=18)'))",
-      "ms": 18389
+      "ms": 13200
     },
     {
       "name": "Ankara Sanayi Odası",
       "ok": true,
       "events": 8,
-      "ms": 8795
+      "ms": 10979
     },
     {
       "name": "Bilkent CYBERPARK",
       "ok": false,
       "events": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cyberpark.com.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cyberpark.com.tr', port=443) at 0x7572d418d1c0>, 'Connection to www.cyberpark.com.tr timed out. (connect timeout=18)'))",
-      "ms": 18148
+      "error": "SSLError: HTTPSConnectionPool(host='www.cyberpark.com.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
+      "ms": 429
     },
     {
       "name": "OSTİM OSB",
-      "ok": false,
+      "ok": true,
       "events": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='ostim.org.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ostim.org.tr', port=443) at 0x7572d418d910>, 'Connection to ostim.org.tr timed out. (connect timeout=18)'))",
-      "ms": 18422
+      "ms": 8051
     }
   ],
   "fresh_event_count": 8,
