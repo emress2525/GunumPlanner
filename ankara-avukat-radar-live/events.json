@@ -1,147 +1,53 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T17:58:03",
+  "generated_at": "2026-12-10T19:45:57",
   "event_count": 29,
   "sources": [
     {
       "name": "Ankara Ticaret Odası",
       "ok": true,
       "events": 0,
-      "ms": 1383
+      "ms": 1374
     },
     {
       "name": "Ankara Barosu",
       "ok": true,
       "events": 0,
-      "ms": 1269
+      "ms": 1736
     },
     {
       "name": "Ankara Kalkınma Ajansı",
       "ok": true,
       "events": 0,
-      "ms": 10037
+      "ms": 12664
     },
     {
       "name": "Ankara Sanayi Odası",
       "ok": true,
-      "events": 0,
-      "ms": 8111
+      "events": 3,
+      "ms": 9536
     },
     {
       "name": "Bilkent CYBERPARK",
       "ok": false,
       "events": 0,
       "error": "SSLError: HTTPSConnectionPool(host='www.cyberpark.com.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
-      "ms": 414
+      "ms": 413
     },
     {
       "name": "OSTİM OSB",
       "ok": true,
       "events": 0,
-      "ms": 6890
+      "ms": 8434
     }
   ],
   "events": [
     {
-      "id": "22705b9955c45649",
-      "title": "İŞYERİ TEHLİKE SINIFLARI KOMİSYON TOPLANTISI GÖRÜŞ TALEBİ",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN İŞYERİ TEHLİKE SINIFLARI KOMİSYON TOPLANTISI GÖRÜŞ TALEBİ Ana Sayfa Duyurular İŞYERİ TEHLİKE SINIFLARI KOMİSYON TOPLANTISI GÖRÜŞ TALEBİ 2026-11-27 00:00:00 İşareti : 05/5000-3547 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden(TOBB) alınan yazıda, 26/12/2012 tarihli ve 28509 sayılı Resmi Gazete'de yayımlanan İş Sağlığı ve Güvenliğine İlişkin İşyeri Tehlike Sınıfları Tebliğinde kullanılan NACE Rev.2.1-Altılı (V3.0) Ekonomik Faaliyet Sınıflamasının her yıl güncellenmekte olduğu belirtilmektedir. TOBB'un da üyesi bulunduğu iş sağlığı ve güvenliğine ilişkin işyeri tehlike sınıflarının belirlenmesinde görevli olan İşyeri Tehlike Sınıfları Komisyonunun, anılan sınıflamaya yeni eklenen tehlike sınıflarının belirlenmesi ve itirazların değerlendirilmesi amacıy",
-      "starts_at": "2026-12-10T00:00:00",
-      "ends_at": "2026-12-10T02:00:00",
-      "venue": "TOBB",
-      "district": "Söğütözü",
-      "city": "Ankara",
-      "online": false,
-      "free": true,
-      "organizer": "Ankara Sanayi Odası",
-      "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/post/isyeri-tehlike-siniflari-komisyon-toplantisi-gorus-talebi-8036",
-      "verified": true,
-      "source_confidence": 99,
-      "categories": [
-        "startup",
-        "sanayi",
-        "dış ticaret",
-        "teknoloji",
-        "insan kaynakları"
-      ],
-      "audience": [
-        "startup kurucuları",
-        "sanayiciler",
-        "ihracatçılar",
-        "insan kaynakları profesyonelleri"
-      ],
-      "legal_needs": [
-        "Yatırım sözleşmeleri",
-        "Şirketler hukuku",
-        "Pay sahipleri sözleşmeleri",
-        "KVKK",
-        "Fikri mülkiyet",
-        "Ticaret hukuku",
-        "Sözleşmeler",
-        "İş hukuku",
-        "Tahsilat",
-        "Uluslararası ticaret",
-        "Yazılım sözleşmeleri"
-      ],
-      "networking_score": 90,
-      "decision_maker_score": 94,
-      "professional_development_score": 80,
-      "corporate_opportunity_score": 98
-    },
-    {
-      "id": "de294cdee2db78f4",
-      "title": "TÜRKİYE-GÜNEY AFRİKA CUMHURİYETİ 1. DÖNEM JETCO TOPLANTISI HK.",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN TÜRKİYE-GÜNEY AFRİKA CUMHURİYETİ 1. DÖNEM JETCO TOPLANTISI HK. Ana Sayfa Duyurular TÜRKİYE-GÜNEY AFRİKA CUMHURİYETİ 1. DÖNEM JETCO TOPLANTISI HK. 2026-11-13 00:00:00 İşareti : 05/5000-3400 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden (TOBB) alınan bir yazıda, Ticaret Bakanlığı'nın yazısına atfen; Türkiye-Güney Afrika Cumhuriyeti Ortak Ekonomik ve Ticari Komisyon (JETCO) I.Dönem Toplantısının 9-10 Aralık 2026 tarihlerinde Ankara'da gerçekleştirilmesinin planlandığı belirtilmektedir. Bu itibarla; Güney Afrika Cumhuriyeti ile ekonomik ve ticari ilişkilerimize ilişkin görüş ve önerilerinizin, en geç 16 Kasım 2026 tarihi mesai bitimine kadar Odamızın dim@aso.org.tr e-posta adresine iletilmesi hususunu bilgilerinize sunarız. Saygılarımızla, Ankara Sanayi",
-      "starts_at": "2026-12-10T00:00:00",
-      "ends_at": "2026-12-10T02:00:00",
-      "venue": "TOBB",
-      "district": "Söğütözü",
-      "city": "Ankara",
-      "online": false,
-      "free": true,
-      "organizer": "Ankara Sanayi Odası",
-      "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/post/turkiye-guney-afrika-cumhuriyeti-1-donem-jetco-toplantisi-hk-8005",
-      "verified": true,
-      "source_confidence": 99,
-      "categories": [
-        "startup",
-        "sanayi",
-        "dış ticaret",
-        "teknoloji",
-        "insan kaynakları"
-      ],
-      "audience": [
-        "startup kurucuları",
-        "sanayiciler",
-        "ihracatçılar",
-        "insan kaynakları profesyonelleri"
-      ],
-      "legal_needs": [
-        "Yatırım sözleşmeleri",
-        "Şirketler hukuku",
-        "Pay sahipleri sözleşmeleri",
-        "KVKK",
-        "Fikri mülkiyet",
-        "Ticaret hukuku",
-        "Sözleşmeler",
-        "İş hukuku",
-        "Tahsilat",
-        "Uluslararası ticaret",
-        "Yazılım sözleşmeleri"
-      ],
-      "networking_score": 90,
-      "decision_maker_score": 94,
-      "professional_development_score": 80,
-      "corporate_opportunity_score": 98
-    },
-    {
-      "id": "40a56e703ac43333",
-      "title": "4. HARP LOJİSTİĞİ VE TEDARİK ZİNCİRİ ZİRVESİ",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN 4. HARP LOJİSTİĞİ VE TEDARİK ZİNCİRİ ZİRVESİ Ana Sayfa Duyurular 4. HARP LOJİSTİĞİ VE TEDARİK ZİNCİRİ ZİRVESİ 2026-11-06 00:00:00 İşareti : 13/5000-3307 İrtibat: tore.silis@aso.org.tr Sayın Üyemiz, T.C. Cumhurbaşkanlığı Savunma Sanayi Başkanlığı, Ankara Sanayi Odası (ASO) ve Savunma ve Havacılık Sanayii İmalatçılar Derneği'nin (SASAD) destekleriyle 2021, 2022 ve 2023 yıllarında Ankara'da düzenlenen Askeri Lojistik ve Destek Zirvesi (DLSS-Defense Logistics Support Summit), Türkiye'de uluslararası otoriteler, üst düzey bürokratlar, kuvvet komutanları ve sektör profesyonellerini bir araya getirmiştir. 2023 yılında düzenlenen Zirve'ye toplam 197 firma, 1568 katılımcı ve 78 adet stantlı firma iştirak etmiş; ayrıca Emniyet Genel Müdürlüğü, Jandarma Genel Komutanlığı ve Sahil Güvenlik Ko",
-      "starts_at": "2026-12-10T00:00:00",
-      "ends_at": "2026-12-10T02:00:00",
+      "id": "46f7d58408cefef4",
+      "title": "GAZİ ÜNİVERSİTESİ FEN BİLİMLERİ ENSTİTÜSÜ LİSANSÜSTÜ PROGRAM BAŞVURULARI BAŞLADI",
+      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN GAZİ ÜNİVERSİTESİ FEN BİLİMLERİ ENSTİTÜSÜ LİSANSÜSTÜ PROGRAM BAŞVURULARI BAŞLADI Ana Sayfa Duyurular GAZİ ÜNİVERSİTESİ FEN BİLİMLERİ ENSTİTÜSÜ LİSANSÜSTÜ PROGRAM BAŞVURULARI BAŞLADI 2026-12-09 00:00:00 İşareti : 12/5000-3796 İrtibat: gym@aso.org.tr Sayın Üyemiz, Odamız ile Gazi Üniversitesi Fen Bilimleri Enstitüsü arasında imzalanan Eğitim İş Birliği Protokolü kapsamında, 2026-2027 Eğitim-Öğretim Yılı Bahar Yarıyılı lisansüstü program başvuruları 11 Aralık 2026 – 28 Aralık 2026 tarihleri arasında gerçekleştirilecektir. Programlara, başvuru koşullarına ve başvuru işlemlerine ilişkin detaylı bilgilere aşağıdaki bağlantıdan ulaşabileceğiniz hususunu bilgilerinize sunarız. Enstitünün Lisansüstü başvuruları hakkındaki duyuruya; https://fbe.gazi.edu.tr/view/announcement/327199?type=1&it",
+      "starts_at": "2026-12-11T00:00:00",
+      "ends_at": "2026-12-11T02:00:00",
       "venue": "Ankara Sanayi Odası",
       "district": "Ankara",
       "city": "Ankara",
@@ -149,7 +55,7 @@
       "free": true,
       "organizer": "Ankara Sanayi Odası",
       "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/post/4-harp-lojistigi-ve-tedarik-zinciri-zirvesi-7995",
+      "source_url": "https://www.aso.org.tr/post/gazi-universitesi-fen-bilimleri-enstitusu-lisansustu-program-basvurulari-basladi-8074",
       "verified": true,
       "source_confidence": 99,
       "categories": [
@@ -157,12 +63,10 @@
         "sanayi",
         "dış ticaret",
         "teknoloji",
-        "insan kaynakları",
-        "networking"
+        "insan kaynakları"
       ],
       "audience": [
         "startup kurucuları",
-        "şirket yöneticileri",
         "sanayiciler",
         "ihracatçılar",
         "insan kaynakları profesyonelleri"
@@ -180,8 +84,8 @@
         "Uluslararası ticaret",
         "Yazılım sözleşmeleri"
       ],
-      "networking_score": 98,
-      "decision_maker_score": 98,
+      "networking_score": 90,
+      "decision_maker_score": 94,
       "professional_development_score": 80,
       "corporate_opportunity_score": 98
     },
@@ -310,6 +214,56 @@
       "decision_maker_score": 58,
       "professional_development_score": 68,
       "corporate_opportunity_score": 56
+    },
+    {
+      "id": "772a7b171edb0b2b",
+      "title": "SANAYİ ŞİRKETLERİ İÇİN REKABET HUKUKU: UYUM, RİSKLER VE PRATİK ÇÖZÜMLER EĞİTİMİ",
+      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN SANAYİ ŞİRKETLERİ İÇİN REKABET HUKUKU: UYUM, RİSKLER VE PRATİK ÇÖZÜMLER EĞİTİMİ Ana Sayfa Duyurular SANAYİ ŞİRKETLERİ İÇİN REKABET HUKUKU: UYUM, RİSKLER VE PRATİK ÇÖZÜMLER EĞİTİMİ 2026-12-09 14:08:00 İşareti : 12/5000- 3780 İrtibat: gym@aso.org.tr Sayın Üyemiz, Ankara Sanayi Odası tarafından düzenlenecek olan \"Sanayi Şirketleri İçin Rekabet Hukuku: Uyum, Riskler ve Pratik Çözümler Eğitimi\", 17 Aralık 2026 Perşembe günü saat 14.00–17.00 arasında ASO Zafer Çağlayan Meclis Salonu'nda Sn. Av. Arb. Dr. Mehmet Yanık tarafından gerçekleştirilecektir. Eğitim kapsamında sanayi şirketlerinin rekabet hukuku açısından karşılaşabileceği riskler, rakiplerle ilişkiler ve bilgi değişimi, satış ve dağıtım uygulamaları, işgücü piyasalarında rekabet, yerinde inceleme süreçleri ve etkin rekabet uyum",
+      "starts_at": "2026-12-16T14:00:00",
+      "ends_at": "2026-12-16T17:00:00",
+      "venue": "Ankara Sanayi Odası",
+      "district": "Ankara",
+      "city": "Ankara",
+      "online": false,
+      "free": true,
+      "organizer": "Ankara Sanayi Odası",
+      "source_name": "Ankara Sanayi Odası",
+      "source_url": "https://www.aso.org.tr/post/sanayi-sirketleri-icin-rekabet-hukuku-uyum-riskler-ve-pratik-cozumler-egitimi-8072",
+      "verified": true,
+      "source_confidence": 99,
+      "categories": [
+        "startup",
+        "sanayi",
+        "dış ticaret",
+        "teknoloji",
+        "insan kaynakları",
+        "hukuk"
+      ],
+      "audience": [
+        "startup kurucuları",
+        "sanayiciler",
+        "ihracatçılar",
+        "insan kaynakları profesyonelleri"
+      ],
+      "legal_needs": [
+        "Yatırım sözleşmeleri",
+        "Şirketler hukuku",
+        "Pay sahipleri sözleşmeleri",
+        "KVKK",
+        "Fikri mülkiyet",
+        "Ticaret hukuku",
+        "Sözleşmeler",
+        "İş hukuku",
+        "Tahsilat",
+        "Uluslararası ticaret",
+        "Yazılım sözleşmeleri",
+        "Mesleki gelişim",
+        "Uyuşmazlık çözümü"
+      ],
+      "networking_score": 90,
+      "decision_maker_score": 94,
+      "professional_development_score": 88,
+      "corporate_opportunity_score": 98
     },
     {
       "id": "afb5dd55cb8a6556",
@@ -499,6 +453,57 @@
       "networking_score": 90,
       "decision_maker_score": 94,
       "professional_development_score": 80,
+      "corporate_opportunity_score": 98
+    },
+    {
+      "id": "1eafc35f1b11f0d9",
+      "title": "TEBD II PROJESİ – AB MÜKTESEBATINA UYUM DESTEK PROGRAMI",
+      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN TEBD II PROJESİ – AB MÜKTESEBATINA UYUM DESTEK PROGRAMI Ana Sayfa Duyurular TEBD II PROJESİ – AB MÜKTESEBATINA UYUM DESTEK PROGRAMI 2026-12-09 00:00:00 İşareti : 13/5000-3779 İrtibat: cevre@aso.org.tr Sayın Üyemiz, Avrupa Birliği tarafından doğrudan desteklenen ve Türkiye Odalar ve Borsalar Birliği (TOBB) ile Eurochambres iş birliğinde yürütülen Türkiye-AB İş Diyaloğu II (TEBD II) Projesi, 2024-2027 yılları arasında uygulanmakta olup, Türkiye ile Avrupa Birliği arasındaki ekonomik ilişkileri güçlendirmeyi hedeflemektedir. Proje kapsamında geliştirilen \"AB Müktesebatına Uyum Destek Programı\" ile firmaların Avrupa Birliği mevzuatına ilişkin farkındalıklarının artırılması, mevcut durumlarının değerlendirilmesi ve uyum süreçlerinin desteklenmesi amaçlanmaktadır. Program kapsamında aşa",
+      "starts_at": "2026-12-30T00:00:00",
+      "ends_at": "2026-12-30T02:00:00",
+      "venue": "TOBB",
+      "district": "Söğütözü",
+      "city": "Ankara",
+      "online": false,
+      "free": true,
+      "organizer": "Ankara Sanayi Odası",
+      "source_name": "Ankara Sanayi Odası",
+      "source_url": "https://www.aso.org.tr/post/tebd-ii-projesi-ab-muktesebatina-uyum-destek-programi-8073",
+      "verified": true,
+      "source_confidence": 99,
+      "categories": [
+        "yatırım",
+        "startup",
+        "sanayi",
+        "dış ticaret",
+        "teknoloji",
+        "insan kaynakları",
+        "hukuk"
+      ],
+      "audience": [
+        "startup kurucuları",
+        "sanayiciler",
+        "ihracatçılar",
+        "insan kaynakları profesyonelleri"
+      ],
+      "legal_needs": [
+        "Yatırım sözleşmeleri",
+        "Şirketler hukuku",
+        "Pay sahipleri sözleşmeleri",
+        "KVKK",
+        "Fikri mülkiyet",
+        "Ticaret hukuku",
+        "Sözleşmeler",
+        "İş hukuku",
+        "Tahsilat",
+        "Uluslararası ticaret",
+        "Yazılım sözleşmeleri",
+        "Mesleki gelişim",
+        "Uyuşmazlık çözümü"
+      ],
+      "networking_score": 97,
+      "decision_maker_score": 98,
+      "professional_development_score": 91,
       "corporate_opportunity_score": 98
     },
     {
