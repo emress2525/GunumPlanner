@@ -1,94 +1,47 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T20:58:07",
-  "event_count": 30,
+  "generated_at": "2026-12-12T19:44:06",
+  "event_count": 31,
   "sources": [
     {
       "name": "Ankara Ticaret Odası",
       "ok": true,
       "events": 0,
-      "ms": 1589
+      "ms": 1617
     },
     {
       "name": "Ankara Barosu",
       "ok": true,
       "events": 0,
-      "ms": 1952
+      "ms": 1892
     },
     {
       "name": "Ankara Kalkınma Ajansı",
       "ok": true,
       "events": 0,
-      "ms": 3379
+      "ms": 13681
     },
     {
       "name": "Ankara Sanayi Odası",
       "ok": true,
-      "events": 2,
-      "ms": 9343
+      "events": 5,
+      "ms": 10136
     },
     {
       "name": "Bilkent CYBERPARK",
       "ok": false,
       "events": 0,
       "error": "SSLError: HTTPSConnectionPool(host='www.cyberpark.com.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
-      "ms": 551
+      "ms": 589
     },
     {
       "name": "OSTİM OSB",
       "ok": true,
       "events": 0,
-      "ms": 8236
+      "ms": 7616
     }
   ],
   "events": [
-    {
-      "id": "442907ca483add4b",
-      "title": "Duyurular",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN Duyurular Ana Sayfa Duyurular DUYURULAR 13. TÜRKMENİSTAN TÜRK İHRAÇ ÜRÜNLERİ FUARI, 2-4 ŞUBAT 2027, AŞKABAT Devamı 27.11.2026 DUYURULAR YENİ MAKİNE EMNİYETİ YÖNETMELİĞİ (2023/1230/AB) SEMİNERİ Devamı 27.11.2026 DUYURULAR TÜRKİYE - İRAN GÜMRÜK İDARESİ BAŞKANLARI 11. TOPLANTISI Devamı 27.11.2026 DUYURULAR GÜRCİSTAN TRANSİT GEÇİŞLERİNDE YENİ HİZMET BEDELİ UYGULAMASI Devamı 27.11.2026 DUYURULAR DENİZ VE HAVA ULAŞTIRMACILIĞINDA KULLANILAN EŞYA HK. Devamı 27.11.2026 DUYURULAR İŞYERİ TEHLİKE SINIFLARI KOMİSYON TOPLANTISI GÖRÜŞ TALEBİ Devamı 27.11.2026 DUYURULAR 50. BAĞDAT ULUSLARARASI FUARI, 23-29 OCAK 2027 Devamı 27.11.2026 DUYURULAR MÜŞAVİRE DANIŞIN UYGULAMASI Devamı 27.11.2026 DUYURULAR LİBYA/ ULUSLARARASI MODERN TIBBİ TEKNOLOJİLER STRATEJİK FORUMU Devamı 26.11.2026 DUYURULAR ULUSLARA",
-      "starts_at": "2026-12-11T23:11:00",
-      "ends_at": "2026-12-12T01:11:00",
-      "venue": "Çevrim içi",
-      "district": "Çevrim içi",
-      "city": "Ankara",
-      "online": true,
-      "free": true,
-      "organizer": "Ankara Sanayi Odası",
-      "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/duyurular",
-      "verified": true,
-      "source_confidence": 99,
-      "categories": [
-        "startup",
-        "sanayi",
-        "dış ticaret",
-        "teknoloji",
-        "insan kaynakları"
-      ],
-      "audience": [
-        "startup kurucuları",
-        "sanayiciler",
-        "ihracatçılar",
-        "insan kaynakları profesyonelleri"
-      ],
-      "legal_needs": [
-        "Yatırım sözleşmeleri",
-        "Şirketler hukuku",
-        "Pay sahipleri sözleşmeleri",
-        "KVKK",
-        "Fikri mülkiyet",
-        "Ticaret hukuku",
-        "Sözleşmeler",
-        "İş hukuku",
-        "Tahsilat",
-        "Uluslararası ticaret",
-        "Yazılım sözleşmeleri"
-      ],
-      "networking_score": 90,
-      "decision_maker_score": 94,
-      "professional_development_score": 80,
-      "corporate_opportunity_score": 98
-    },
     {
       "id": "5d7971ce880e9b01",
       "title": "IFEX AQABA 2026 FUARI/14-16 ARALIK 2026, AKABE-ÜRDÜN",
@@ -315,17 +268,17 @@
     {
       "id": "4e0e7d115c6029bc",
       "title": "TİCARET BAKANLIĞI İHRACAT SÜREÇLERİ VE DEVLET DESTEKLERİ EĞİTİM PROGRAMI",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN TİCARET BAKANLIĞI İHRACAT SÜREÇLERİ VE DEVLET DESTEKLERİ EĞİTİM PROGRAMI Ana Sayfa Duyurular TİCARET BAKANLIĞI İHRACAT SÜREÇLERİ VE DEVLET DESTEKLERİ EĞİTİM PROGRAMI 2026-12-04 00:00:00 İşareti : 05/5000-3717 İrtibat: dim@aso.org.tr Sayın Üyemiz; Ticaret Bakanlığı İhracat Genel Müdürlüğü'nden gelen yazıda; 22-23-24 Aralık 2026 tarihlerinde \"Ticaret Bakanlığı İhracat Süreçleri ve Devlet Destekleri Eğitim Programı'nın çevrimiçi olarak gerçekleştirileceği ve eğitim programı sonunda, eğitimin en az üçte ikilik kısmına katılım sağlayan katılımcılar adına Dijital Katılım Belgesi düzenleneceği belirtilmiş olup, programa katılmak isteyenlerin 21 Aralık 2026 tarihi mesai bitimine kadar aşağıda verilen link üzerinden kayıt yaptırmalarının gerektiği belirtilmiştir. Bilgilerinize Sunarız. Say",
+      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN TİCARET BAKANLIĞI İHRACAT SÜREÇLERİ VE DEVLET DESTEKLERİ EĞİTİM PROGRAMI Ana Sayfa Duyurular TİCARET BAKANLIĞI İHRACAT SÜREÇLERİ VE DEVLET DESTEKLERİ EĞİTİM PROGRAMI 2026-12-11 00:00:00 İşareti : 05/5000 -3790 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden alınan bir yazıda, Ticaret Bakanlığı'nın yazısına atfen; 22-23-24 Aralık 2026 tarihlerinde \"İhracat Süreçleri ve Devlet Destekleri\" konulu çevrim içi bir eğitim programı düzenleneceği ve eğitimin en az üçte ikisine katılım sağlayanlar adına Dijital Katılım Belgesi düzenleneceği bildirilmektedir. Programa katılımın ücretsiz olduğu belirtilmiş olup katılım sağlamak isteyenlerin 21 Aralık 2026 tarihine kadar ekte belirtilen bağlantı üzerinden başvuru yapmaları gerektiği ifade edilmektedir. Eğitim prog",
       "starts_at": "2026-12-21T00:00:00",
       "ends_at": "2026-12-21T02:00:00",
-      "venue": "Ankara Sanayi Odası",
-      "district": "Ankara",
+      "venue": "Çevrim içi",
+      "district": "Çevrim içi",
       "city": "Ankara",
-      "online": false,
+      "online": true,
       "free": true,
       "organizer": "Ankara Sanayi Odası",
       "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/post/ticaret-bakanligi-ihracat-surecleri-ve-devlet-destekleri-egitim-programi-8055",
+      "source_url": "https://www.aso.org.tr/post/ticaret-bakanligi-ihracat-surecleri-ve-devlet-destekleri-egitim-programi-8083",
       "verified": true,
       "source_confidence": 99,
       "categories": [
@@ -337,7 +290,6 @@
       ],
       "audience": [
         "startup kurucuları",
-        "şirket yöneticileri",
         "sanayiciler",
         "ihracatçılar",
         "insan kaynakları profesyonelleri"
@@ -356,7 +308,7 @@
         "Yazılım sözleşmeleri"
       ],
       "networking_score": 90,
-      "decision_maker_score": 98,
+      "decision_maker_score": 94,
       "professional_development_score": 80,
       "corporate_opportunity_score": 98
     },
@@ -422,6 +374,53 @@
       "organizer": "Ankara Sanayi Odası",
       "source_name": "Ankara Sanayi Odası",
       "source_url": "https://www.aso.org.tr/post/tubitak-2244-sanayi-doktora-programi-2026-yili-cagri-duyurusu-7989",
+      "verified": true,
+      "source_confidence": 99,
+      "categories": [
+        "startup",
+        "sanayi",
+        "dış ticaret",
+        "teknoloji",
+        "insan kaynakları"
+      ],
+      "audience": [
+        "startup kurucuları",
+        "sanayiciler",
+        "ihracatçılar",
+        "insan kaynakları profesyonelleri"
+      ],
+      "legal_needs": [
+        "Yatırım sözleşmeleri",
+        "Şirketler hukuku",
+        "Pay sahipleri sözleşmeleri",
+        "KVKK",
+        "Fikri mülkiyet",
+        "Ticaret hukuku",
+        "Sözleşmeler",
+        "İş hukuku",
+        "Tahsilat",
+        "Uluslararası ticaret",
+        "Yazılım sözleşmeleri"
+      ],
+      "networking_score": 90,
+      "decision_maker_score": 94,
+      "professional_development_score": 80,
+      "corporate_opportunity_score": 98
+    },
+    {
+      "id": "0c53a8e5dafdccf7",
+      "title": "İHRACAT AKADEMİSİ İHRACAT DESTEKLERİ ÇEVRİM İÇİ EĞİTİM PROGRAMI",
+      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN İHRACAT AKADEMİSİ İHRACAT DESTEKLERİ ÇEVRİM İÇİ EĞİTİM PROGRAMI Ana Sayfa Duyurular İHRACAT AKADEMİSİ İHRACAT DESTEKLERİ ÇEVRİM İÇİ EĞİTİM PROGRAMI 2026-12-11 00:00:00 İşareti : 05/5000 -3788 İrtibat: dim@aso.org.tr Sayın Üyemiz, Ticaret Bakanlığı'ndan alınan bir yazıda; • İhracatçıların eğitimine yönelik faaliyetlere kurumsal nitelik kazandırmak, dış ticaret alanında yetişmiş iş gücünün niteliğini artırmak ve üniversitelerin akademik birikiminden azami ölçüde faydalanmak amacıyla Yükseköğretim Kurulu iş birliğinde İhracat Akademisi hayata geçirilmiştir. • Akademi bünyesinde 12-23 Aralık 2026 tarihlerinde çevrim içi İhracat Destekleri Eğitim Programı düzenlenecektir. • Program sonunda 26 Aralık 2026'da çevrim içi ve çoktan seçmeli sınav yapılacak, katılımcılara Ticaret Bakanlığı o",
+      "starts_at": "2026-12-23T00:00:00",
+      "ends_at": "2026-12-23T02:00:00",
+      "venue": "Çevrim içi",
+      "district": "Çevrim içi",
+      "city": "Ankara",
+      "online": true,
+      "free": true,
+      "organizer": "Ankara Sanayi Odası",
+      "source_name": "Ankara Sanayi Odası",
+      "source_url": "https://www.aso.org.tr/post/ihracat-akademisi-ihracat-destekleri-cevrim-ici-egitim-programi-8085",
       "verified": true,
       "source_confidence": 99,
       "categories": [
@@ -1376,6 +1375,54 @@
       ],
       "networking_score": 90,
       "decision_maker_score": 94,
+      "professional_development_score": 80,
+      "corporate_opportunity_score": 98
+    },
+    {
+      "id": "d52d9c7059b03b2a",
+      "title": "FUAR DUYURUSU HK",
+      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN FUAR DUYURUSU HK Ana Sayfa Duyurular FUAR DUYURUSU HK 2026-12-11 00:00:00 İşareti : 05/5000 -3792 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden alınan bir yazıda; 14. Irak Güvenlik, Savunma, Askerî Sanayi ve Siber Güvenlik Fuarı'nın 17-20 Nisan 2027 tarihleri arasında Bağdat Uluslararası Fuar Alanı'nda düzenleneceği bildirilmektedir. Fuar hakkında bilgi almak için info@unitedevents.iq e-posta adresi veya +964 780 666 6661 / +964 780 777 7771 numaralı telefonlar üzerinden iletişime geçilebileceği ifade edilmektedir. Bilgilerinize sunarız. Saygılarımızla, Ankara Sanayi Odası KURUMSAL YAPI Aso'nun Tarihçesi Kalite Politikamız Harç Tarifesi Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Progr",
+      "starts_at": "2027-04-20T00:00:00",
+      "ends_at": "2027-04-20T02:00:00",
+      "venue": "TOBB",
+      "district": "Söğütözü",
+      "city": "Ankara",
+      "online": false,
+      "free": true,
+      "organizer": "Ankara Sanayi Odası",
+      "source_name": "Ankara Sanayi Odası",
+      "source_url": "https://www.aso.org.tr/post/fuar-duyurusu-hk-8081",
+      "verified": true,
+      "source_confidence": 99,
+      "categories": [
+        "startup",
+        "sanayi",
+        "dış ticaret",
+        "teknoloji",
+        "insan kaynakları"
+      ],
+      "audience": [
+        "yatırımcılar",
+        "startup kurucuları",
+        "sanayiciler",
+        "ihracatçılar",
+        "insan kaynakları profesyonelleri"
+      ],
+      "legal_needs": [
+        "Yatırım sözleşmeleri",
+        "Şirketler hukuku",
+        "Pay sahipleri sözleşmeleri",
+        "KVKK",
+        "Fikri mülkiyet",
+        "Ticaret hukuku",
+        "Sözleşmeler",
+        "İş hukuku",
+        "Tahsilat",
+        "Uluslararası ticaret",
+        "Yazılım sözleşmeleri"
+      ],
+      "networking_score": 90,
+      "decision_maker_score": 98,
       "professional_development_score": 80,
       "corporate_opportunity_score": 98
     },
