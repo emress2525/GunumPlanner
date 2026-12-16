@@ -1,94 +1,47 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T00:26:49",
-  "event_count": 36,
+  "generated_at": "2026-12-16T15:26:23",
+  "event_count": 35,
   "sources": [
     {
       "name": "Ankara Ticaret Odası",
       "ok": true,
       "events": 0,
-      "ms": 1531
+      "ms": 1524
     },
     {
       "name": "Ankara Barosu",
       "ok": true,
       "events": 0,
-      "ms": 1374
+      "ms": 1767
     },
     {
       "name": "Ankara Kalkınma Ajansı",
       "ok": true,
       "events": 1,
-      "ms": 13171
+      "ms": 12783
     },
     {
       "name": "Ankara Sanayi Odası",
       "ok": true,
       "events": 5,
-      "ms": 9005
+      "ms": 10361
     },
     {
       "name": "Bilkent CYBERPARK",
       "ok": false,
       "events": 0,
       "error": "SSLError: HTTPSConnectionPool(host='www.cyberpark.com.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
-      "ms": 462
+      "ms": 425
     },
     {
       "name": "OSTİM OSB",
       "ok": true,
-      "events": 0,
-      "ms": 7771
+      "events": 1,
+      "ms": 10889
     }
   ],
   "events": [
-    {
-      "id": "5d7971ce880e9b01",
-      "title": "IFEX AQABA 2026 FUARI/14-16 ARALIK 2026, AKABE-ÜRDÜN",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN IFEX AQABA 2026 FUARI/14-16 ARALIK 2026, AKABE-ÜRDÜN Ana Sayfa Duyurular IFEX AQABA 2026 FUARI/14-16 ARALIK 2026, AKABE-ÜRDÜN 2026-11-24 00:00:00 İşareti : 05/5000 -3472 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden alınan bir yazıda, Ulaştırma ve Altyapı Bakanlığı'nın yazısına atfen; 14-16 Aralık 2026 tarihlerinde Akabe Uluslararası Fuar Merkezi'nde \"International Exhibition and Conference for Freight Forwarding, Customs Clearance and Logistics Services (JIFEX AQABA 2026)\" fuarının ikincisinin düzenleneceği belirtilmiştir. Fuara ilişkin detaylı bilgilere https://www.jifexjordan.com/ adresinden ulaşılabilmektedir. Bilgilerinize sunarız. Saygılarımızla, Ankara Sanayi Odası KURUMSAL YAPI Aso'nun Tarihçesi Kalite Politikamız Harç Tarifesi Birim Politik",
-      "starts_at": "2026-12-16T00:00:00",
-      "ends_at": "2026-12-16T02:00:00",
-      "venue": "TOBB",
-      "district": "Söğütözü",
-      "city": "Ankara",
-      "online": false,
-      "free": true,
-      "organizer": "Ankara Sanayi Odası",
-      "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/post/ifex-aqaba-2026-fuari-14-16-aralik-2026-akabe-urdun-8022",
-      "verified": true,
-      "source_confidence": 99,
-      "categories": [
-        "startup",
-        "sanayi",
-        "dış ticaret",
-        "teknoloji",
-        "insan kaynakları"
-      ],
-      "audience": [
-        "startup kurucuları",
-        "sanayiciler",
-        "ihracatçılar",
-        "insan kaynakları profesyonelleri"
-      ],
-      "legal_needs": [
-        "Yatırım sözleşmeleri",
-        "Şirketler hukuku",
-        "Pay sahipleri sözleşmeleri",
-        "KVKK",
-        "Fikri mülkiyet",
-        "Ticaret hukuku",
-        "Sözleşmeler",
-        "İş hukuku",
-        "Tahsilat",
-        "Uluslararası ticaret",
-        "Yazılım sözleşmeleri"
-      ],
-      "networking_score": 90,
-      "decision_maker_score": 94,
-      "professional_development_score": 80,
-      "corporate_opportunity_score": 98
-    },
     {
       "id": "5f82ddd8b1330b8e",
       "title": "GIDA TEKNOLOJİLERİNDE ÜNİVERSİTE-SANAYİ İŞBİRLİĞİ ÇALIŞTAYI",
@@ -135,38 +88,6 @@
       "decision_maker_score": 94,
       "professional_development_score": 80,
       "corporate_opportunity_score": 98
-    },
-    {
-      "id": "0997e7952d60c3da",
-      "title": "SRI LANKA İŞ FORUMU",
-      "description": "SRI LANKA İŞ FORUMU - Ankara Ticaret Odası etkinliği.",
-      "starts_at": "2026-12-16T10:30:00",
-      "ends_at": "2026-12-16T12:00:00",
-      "venue": "Online",
-      "district": "Çankaya",
-      "city": "Ankara",
-      "online": false,
-      "free": true,
-      "organizer": "Ankara Ticaret Odası",
-      "source_name": "Ankara Ticaret Odası",
-      "source_url": "https://www.atonet.org.tr/EtkinlikArsivi",
-      "verified": true,
-      "source_confidence": 99,
-      "categories": [
-        "networking"
-      ],
-      "audience": [
-        "sektör profesyonelleri"
-      ],
-      "legal_needs": [
-        "Ticaret hukuku",
-        "Sözleşmeler",
-        "KVKK"
-      ],
-      "networking_score": 72,
-      "decision_maker_score": 58,
-      "professional_development_score": 68,
-      "corporate_opportunity_score": 56
     },
     {
       "id": "772a7b171edb0b2b",
@@ -216,6 +137,55 @@
       "networking_score": 90,
       "decision_maker_score": 94,
       "professional_development_score": 88,
+      "corporate_opportunity_score": 98
+    },
+    {
+      "id": "e941cdb3083d100d",
+      "title": "OSTİM’den 3 Girişime Ödül",
+      "description": "OSTİM’den 3 Girişime Ödül | Ostim Organize Sanayi Bölgesi 1 2 2 Firma Girişi Online İşlemler Şikayet Sorgulama Öneri İstek Formu Ostim Web TV OSTİM Radyo Anasayfa Kurumsal OSTİM Hakkında OSB Müdürlüğü Başkandan Mesaj Yönetim Kurulu Organizasyon Kalite Politikası Bölgesel Kalkınma Kurumsal Kimlik Faaliyet Raporları Hizmetler Yeşil Dönüşüm ve Sürdürülebilirlik Ofisi OSTİM Dijital Dönüşüm Ofisi Dış Ticaret Koordinatörlüğü Basın ve Halkla İlişkiler Müdürlüğü Bilgi ve İletişim Teknolojileri Müdürlüğü Enerji Müdürlüğü İmar ve Altyapı Müdürlüğü İşyeri Açma ve Çalışma Ruhsat Müdürlüğü Çevre ve Güvenlik Müdürlüğü Mali ve İdari İşler Müdürlüğü Müşteri İlişkileri Koordinatörlüğü Lisanssız Güneş Enerjisi Santrali Başvurusu Firmalar & Ürünler Basın Merkezi İstihdam Ofisi İletişim Türkçe Türkçe English Anasayfa Haberler OSTİM’den 3 Girişime Ödül OSTİM’den 3 Girişime Ödül OSTİM ekosisteminin 20 yıla yakındır iş ortakları arasında yer aldığı ODTÜ Teknokent’in Girişimcilik Programı Yeni Fikirler Yeni İşler bu yıl Growth Circuit Demoday olarak gerçekleştirildi. Programda OSTİM, 3 girişimciye özel ödül verdi. Oluşturulma Tarihi: 15.12.2026 / Güncellenme Tarihi: 16.12.2026 / Kategoriler: Haber 13 girişimin yatırımcıların karşısına çıktığı programda OSTİM Özel Ödülünü OSTİM Yönetim Kurulu Başkanı Orhan Aydın, OSTİM OSB Bölge Müdürü Adem Arıcı, OSTİM Vakfı Müdürü Gülnaz Karaosmanoğlu, OSTİM Yatırım A.Ş. Genel Müdürü Abdullah Çörtü, Ostim Teknopark Genel Müdürü Dr. Derya Çağlar, OSTİM Vakfı Finans Koordinatörü Serdar Marasalı takdim etti. OSTİM ekosisteminin 20 yıla yakındır iş ortakları arasında",
+      "starts_at": "2026-12-16T15:12:00",
+      "ends_at": "2026-12-16T17:12:00",
+      "venue": "Çevrim içi",
+      "district": "Çevrim içi",
+      "city": "Ankara",
+      "online": true,
+      "free": true,
+      "organizer": "OSTİM OSB",
+      "source_name": "OSTİM OSB",
+      "source_url": "https://ostim.org.tr/haberler/ostim-den-3-girisime-odul",
+      "verified": true,
+      "source_confidence": 97,
+      "categories": [
+        "yatırım",
+        "startup",
+        "sanayi",
+        "dış ticaret",
+        "teknoloji",
+        "insan kaynakları"
+      ],
+      "audience": [
+        "yatırımcılar",
+        "startup kurucuları",
+        "şirket yöneticileri",
+        "sanayiciler",
+        "ihracatçılar"
+      ],
+      "legal_needs": [
+        "Yatırım sözleşmeleri",
+        "Şirketler hukuku",
+        "Pay sahipleri sözleşmeleri",
+        "KVKK",
+        "Fikri mülkiyet",
+        "Ticaret hukuku",
+        "Sözleşmeler",
+        "İş hukuku",
+        "Tahsilat",
+        "Uluslararası ticaret",
+        "Yazılım sözleşmeleri"
+      ],
+      "networking_score": 97,
+      "decision_maker_score": 98,
+      "professional_development_score": 83,
       "corporate_opportunity_score": 98
     },
     {
