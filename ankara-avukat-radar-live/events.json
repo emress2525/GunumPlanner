@@ -1,147 +1,53 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T10:11:39",
-  "event_count": 34,
+  "generated_at": "2026-12-21T11:54:34",
+  "event_count": 32,
   "sources": [
     {
       "name": "Ankara Ticaret Odası",
       "ok": true,
       "events": 0,
-      "ms": 1486
+      "ms": 1710
     },
     {
       "name": "Ankara Barosu",
       "ok": true,
       "events": 0,
-      "ms": 1541
+      "ms": 1769
     },
     {
       "name": "Ankara Kalkınma Ajansı",
-      "ok": true,
-      "events": 1,
-      "ms": 11566
+      "ok": false,
+      "events": 0,
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='ankaraka.org.tr', port=443): Max retries exceeded with url: /etkinlikler (Caused by ConnectTimeoutError(<HTTPSConnection(host='ankaraka.org.tr', port=443) at 0x7f1f095f0350>, 'Connection to ankaraka.org.tr timed out. (connect timeout=18)'))",
+      "ms": 18377
     },
     {
       "name": "Ankara Sanayi Odası",
       "ok": true,
-      "events": 7,
-      "ms": 9135
+      "events": 6,
+      "ms": 10060
     },
     {
       "name": "Bilkent CYBERPARK",
       "ok": false,
       "events": 0,
-      "error": "SSLError: HTTPSConnectionPool(host='www.cyberpark.com.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
-      "ms": 488
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cyberpark.com.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cyberpark.com.tr', port=443) at 0x7f1f09156cc0>, 'Connection to www.cyberpark.com.tr timed out. (connect timeout=18)'))",
+      "ms": 18213
     },
     {
       "name": "OSTİM OSB",
-      "ok": true,
+      "ok": false,
       "events": 0,
-      "ms": 8467
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='ostim.org.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ostim.org.tr', port=443) at 0x7f1f0951ce90>, 'Connection to ostim.org.tr timed out. (connect timeout=18)'))",
+      "ms": 19551
     }
   ],
   "events": [
     {
-      "id": "55496b50b46a2922",
-      "title": "SELECTUSA YATIRIM ZİRVESİ – SÜPER ERKEN KAYIT İNDİRİMİ İÇİN SON GÜN: 21 ARALIK",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN SELECTUSA YATIRIM ZİRVESİ – SÜPER ERKEN KAYIT İNDİRİMİ İÇİN SON GÜN: 21 ARALIK Ana Sayfa Duyurular SELECTUSA YATIRIM ZİRVESİ – SÜPER ERKEN KAYIT İNDİRİMİ İÇİN SON GÜN: 21 ARALIK 2026-12-14 00:00:00 İşareti : 05/5000 -3874 İrtibat: dim@aso.org.tr Sayın Üyemiz, ABD Büyükelçiliği Ticaret Müsteşarlığı'ndan alınan bir yazıda; • ABD Ticaret Bakanlığı, uluslararası firmaların ABD pazarına girişini ve ülkedeki faaliyetlerini büyütmelerini desteklemek amacıyla SelectUSA programını (https://www.trade.gov/selectusa) yürütmekte olup program aracılığıyla eyalet ekonomik kalkınma ajansları, uzman hizmet sağlayıcılar ve danışmanlık firmalarıyla bağlantı kurulabilmektedir. • Dünyanın en büyük yatırım etkinliği olan SelectUSA Yatırım Zirvesi, 2–5 Mayıs 2027 tarihlerinde Maryland'deki Gaylord Natio",
-      "starts_at": "2026-12-21T00:00:00",
-      "ends_at": "2026-12-21T02:00:00",
-      "venue": "Ankara Sanayi Odası",
-      "district": "Ankara",
-      "city": "Ankara",
-      "online": false,
-      "free": true,
-      "organizer": "Ankara Sanayi Odası",
-      "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/post/selectusa-yatirim-zirvesi-super-erken-kayit-indirimi-icin-son-gun-21-aralik-8092",
-      "verified": true,
-      "source_confidence": 99,
-      "categories": [
-        "yatırım",
-        "startup",
-        "sanayi",
-        "dış ticaret",
-        "teknoloji",
-        "insan kaynakları",
-        "networking"
-      ],
-      "audience": [
-        "startup kurucuları",
-        "sanayiciler",
-        "ihracatçılar",
-        "insan kaynakları profesyonelleri"
-      ],
-      "legal_needs": [
-        "Yatırım sözleşmeleri",
-        "Şirketler hukuku",
-        "Pay sahipleri sözleşmeleri",
-        "KVKK",
-        "Fikri mülkiyet",
-        "Ticaret hukuku",
-        "Sözleşmeler",
-        "İş hukuku",
-        "Tahsilat",
-        "Uluslararası ticaret",
-        "Yazılım sözleşmeleri"
-      ],
-      "networking_score": 98,
-      "decision_maker_score": 98,
-      "professional_development_score": 83,
-      "corporate_opportunity_score": 98
-    },
-    {
-      "id": "4e0e7d115c6029bc",
-      "title": "TİCARET BAKANLIĞI İHRACAT SÜREÇLERİ VE DEVLET DESTEKLERİ EĞİTİM PROGRAMI",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN TİCARET BAKANLIĞI İHRACAT SÜREÇLERİ VE DEVLET DESTEKLERİ EĞİTİM PROGRAMI Ana Sayfa Duyurular TİCARET BAKANLIĞI İHRACAT SÜREÇLERİ VE DEVLET DESTEKLERİ EĞİTİM PROGRAMI 2026-12-11 00:00:00 İşareti : 05/5000 -3790 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden alınan bir yazıda, Ticaret Bakanlığı'nın yazısına atfen; 22-23-24 Aralık 2026 tarihlerinde \"İhracat Süreçleri ve Devlet Destekleri\" konulu çevrim içi bir eğitim programı düzenleneceği ve eğitimin en az üçte ikisine katılım sağlayanlar adına Dijital Katılım Belgesi düzenleneceği bildirilmektedir. Programa katılımın ücretsiz olduğu belirtilmiş olup katılım sağlamak isteyenlerin 21 Aralık 2026 tarihine kadar ekte belirtilen bağlantı üzerinden başvuru yapmaları gerektiği ifade edilmektedir. Eğitim prog",
-      "starts_at": "2026-12-21T00:00:00",
-      "ends_at": "2026-12-21T02:00:00",
-      "venue": "Çevrim içi",
-      "district": "Çevrim içi",
-      "city": "Ankara",
-      "online": true,
-      "free": true,
-      "organizer": "Ankara Sanayi Odası",
-      "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/post/ticaret-bakanligi-ihracat-surecleri-ve-devlet-destekleri-egitim-programi-8083",
-      "verified": true,
-      "source_confidence": 99,
-      "categories": [
-        "startup",
-        "sanayi",
-        "dış ticaret",
-        "teknoloji",
-        "insan kaynakları"
-      ],
-      "audience": [
-        "startup kurucuları",
-        "sanayiciler",
-        "ihracatçılar",
-        "insan kaynakları profesyonelleri"
-      ],
-      "legal_needs": [
-        "Yatırım sözleşmeleri",
-        "Şirketler hukuku",
-        "Pay sahipleri sözleşmeleri",
-        "KVKK",
-        "Fikri mülkiyet",
-        "Ticaret hukuku",
-        "Sözleşmeler",
-        "İş hukuku",
-        "Tahsilat",
-        "Uluslararası ticaret",
-        "Yazılım sözleşmeleri"
-      ],
-      "networking_score": 90,
-      "decision_maker_score": 94,
-      "professional_development_score": 80,
-      "corporate_opportunity_score": 98
-    },
-    {
       "id": "110b9ac59efc0610",
       "title": "ÖZBEKİSTAN ÖZELLEŞTİRME PROGRAMI VE YENİ TAŞKENT YATIRIM FIRSATLARI TOPLANTISI",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ÖZBEKİSTAN ÖZELLEŞTİRME PROGRAMI VE YENİ TAŞKENT YATIRIM FIRSATLARI TOPLANTISI Ana Sayfa Duyurular ÖZBEKİSTAN ÖZELLEŞTİRME PROGRAMI VE YENİ TAŞKENT YATIRIM FIRSATLARI TOPLANTISI 2026-12-17 00:00:00 İşareti : 05/5000-3944 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden (TOBB) alınan bir yazıda, ekonomideki kamu ağırlığını azaltmayı ve uluslararası yatırımları ülkeye çekmeyi hedefleyen Özbekistan'ın, ekonomik reform süreci kapsamında kamu varlıklarının özelleştirilmesi programını genişleterek bu alandaki çalışmalarına hız verdiği ifade edilmektedir. Öte yandan, ülkenin geleceğe yönelik en kapsamlı şehircilik girişimlerinden biri olan Yeni Taşkent projesinde de inşa ve planlama süreçlerinin sürdürülmekte olduğu belirtilmekle birlikte her iki projenin Tür",
+      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı ÖZBEKİSTAN ÖZELLEŞTİRME PROGRAMI VE YENİ TAŞKENT YATIRIM FIRSATLARI TOPLANTISI Ana Sayfa Duyurular ÖZBEKİSTAN ÖZELLEŞTİRME PROGRAMI VE YENİ TAŞKENT YATIRIM FIRSATLARI TOPLANTISI 2026-12-17 00:00:00 İşareti : 05/5000-3944 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden (TOBB) alınan bir yazıda, ekonomideki kamu ağırlığını azaltmayı ve uluslararası yatırımları ülkeye çekmeyi hedefleyen Özbekistan'ın, ekonomik reform süreci kapsamında kamu varlıklarının özelleştirilmesi programını genişleterek bu alandaki çalışmalarına hız verdiği ifade edilmektedir. Öte yandan, ülkenin geleceğe yönelik en kapsamlı şehircilik girişimlerinden biri olan Yeni Taşkent projesinde de inşa ve planlam",
       "starts_at": "2026-12-22T00:00:00",
       "ends_at": "2026-12-22T02:00:00",
       "venue": "TOBB",
@@ -284,7 +190,7 @@
     {
       "id": "88c18ce4cb50a8f5",
       "title": "GIDA TEKNOLOJİLERİNDE ÜNİVERSİTE-SANAYİ İŞBİRLİĞİ ÇALIŞTAYI",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN GIDA TEKNOLOJİLERİNDE ÜNİVERSİTE-SANAYİ İŞBİRLİĞİ ÇALIŞTAYI Ana Sayfa Duyurular GIDA TEKNOLOJİLERİNDE ÜNİVERSİTE-SANAYİ İŞBİRLİĞİ ÇALIŞTAYI 2026-12-15 00:00:00 İşareti : 00000013/5000-3893 İrtibat: cevre@aso.org.tr Sayın Üyemiz, TÜBİTAK-TEYDEB Teknoloji Transfer Mekanizmaları Destekleme Grubu (TEMEG) tarafından yürütülen \"Teknoloji Odaklı Sanayi-Üniversite Eşleştirme Projesi\" kapsamında, 22 Aralık 2026 Salı günü \"Gıda Teknolojilerinde Üniversite-Sanayi İşbirliği Çalıştayı\" düzenlenecektir. Çalıştay programında; üniversite-sanayi iş birliğinin Ar-Ge merkezlerinin ulusal ve uluslararası rekabet gücündeki rolü, akademik yaklaşımlar ve proje geliştirme deneyimleri, gıda sektöründeki 1505 başarı hikâyesi ile yoğurt ve pastil teknolojilerinin ticarileşme deneyimleri ele alınacaktır. Tar",
+      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı GIDA TEKNOLOJİLERİNDE ÜNİVERSİTE-SANAYİ İŞBİRLİĞİ ÇALIŞTAYI Ana Sayfa Duyurular GIDA TEKNOLOJİLERİNDE ÜNİVERSİTE-SANAYİ İŞBİRLİĞİ ÇALIŞTAYI 2026-12-15 00:00:00 İşareti : 00000013/5000-3893 İrtibat: cevre@aso.org.tr Sayın Üyemiz, TÜBİTAK-TEYDEB Teknoloji Transfer Mekanizmaları Destekleme Grubu (TEMEG) tarafından yürütülen \"Teknoloji Odaklı Sanayi-Üniversite Eşleştirme Projesi\" kapsamında, 22 Aralık 2026 Salı günü \"Gıda Teknolojilerinde Üniversite-Sanayi İşbirliği Çalıştayı\" düzenlenecektir. Çalıştay programında; üniversite-sanayi iş birliğinin Ar-Ge merkezlerinin ulusal ve uluslararası rekabet gücündeki rolü, akademik yaklaşımlar ve proje geliştirme deneyimleri, gıda sektöründeki 1505 başarı hikâyesi ile",
       "starts_at": "2026-12-22T09:00:00",
       "ends_at": "2026-12-22T16:30:00",
       "venue": "Ankara Sanayi Odası",
@@ -378,7 +284,7 @@
     {
       "id": "815e286c71a8ae86",
       "title": "4 KISIM 4 KALEM LED PROJEKTÖR ALIMI İHALE İLANI",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN 4 KISIM 4 KALEM LED PROJEKTÖR ALIMI İHALE İLANI Ana Sayfa Duyurular 4 KISIM 4 KALEM LED PROJEKTÖR ALIMI İHALE İLANI 2026-12-14 00:00:00 İşareti : 05/5000-3872 İrtibat: dim@aso.org.tr Sayın Üyemiz, İçişleri Bakanlığı Jandarma Genel Komutanlığı İzmir Jandarma Tedarik Merkezi Komutanlığınca 25 Aralık 2026 tarihinde saat 10.30'da elektronik ortamda gerçekleştirilecek olan \"4 Kısım 4 Kalem LED Projektör Alımı\" ihalesine ait ilan metni ekte bilgilerinize sunulmaktadır. Saygılarımızla, Ankara Sanayi Odası Ek Listesi 414375Ihale Ilani (3 Sayfa).pdf KURUMSAL YAPI Aso'nun Tarihçesi Kalite Politikamız Harç Tarifesi Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programları Organizasyon Şeması Disiplin Kurulu İştirakler-Ortaklıklar",
+      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı 4 KISIM 4 KALEM LED PROJEKTÖR ALIMI İHALE İLANI Ana Sayfa Duyurular 4 KISIM 4 KALEM LED PROJEKTÖR ALIMI İHALE İLANI 2026-12-14 00:00:00 İşareti : 05/5000-3872 İrtibat: dim@aso.org.tr Sayın Üyemiz, İçişleri Bakanlığı Jandarma Genel Komutanlığı İzmir Jandarma Tedarik Merkezi Komutanlığınca 25 Aralık 2026 tarihinde saat 10.30'da elektronik ortamda gerçekleştirilecek olan \"4 Kısım 4 Kalem LED Projektör Alımı\" ihalesine ait ilan metni ekte bilgilerinize sunulmaktadır. Saygılarımızla, Ankara Sanayi Odası Ek Listesi 414375Ihale Ilani (3 Sayfa).pdf KURUMSAL YAPI Aso'nun Tarihçesi Kalite Politikamız Harç Tarifesi Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu &",
       "starts_at": "2026-12-25T00:00:00",
       "ends_at": "2026-12-25T02:00:00",
       "venue": "Ankara Sanayi Odası",
@@ -760,7 +666,7 @@
     {
       "id": "e814e7f614fc9899",
       "title": "5 KISIM YATAKHANE MALZEMESİ ALIMI İHALE İLANI",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN 5 KISIM YATAKHANE MALZEMESİ ALIMI İHALE İLANI Ana Sayfa Duyurular 5 KISIM YATAKHANE MALZEMESİ ALIMI İHALE İLANI 2026-12-17 00:00:00 İşareti : 05/5000-3943 İrtibat: dim@aso.org.tr Sayın Üyemiz, İçişleri Bakanlığı Jandarma Genel Komutanlığı İzmir Jandarma Tedarik Merkezi Komutanlığınca 06 Ocak 2027 tarihinde saat:10.00'da elektronik ortamda gerçekleştirilecek olan \"5 Kısım Yatakhane Malzemesi\" ihalesine ait ilan metni ekte bilgilerinize sunulmaktadır. Saygılarımızla, ANKARA SANAYİ ODASI Ek Listesi İhale İlanı.pdf KURUMSAL YAPI Aso'nun Tarihçesi Kalite Politikamız Harç Tarifesi Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programları Organizasyon Şeması Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo",
+      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı 5 KISIM YATAKHANE MALZEMESİ ALIMI İHALE İLANI Ana Sayfa Duyurular 5 KISIM YATAKHANE MALZEMESİ ALIMI İHALE İLANI 2026-12-17 00:00:00 İşareti : 05/5000-3943 İrtibat: dim@aso.org.tr Sayın Üyemiz, İçişleri Bakanlığı Jandarma Genel Komutanlığı İzmir Jandarma Tedarik Merkezi Komutanlığınca 06 Ocak 2027 tarihinde saat:10.00'da elektronik ortamda gerçekleştirilecek olan \"5 Kısım Yatakhane Malzemesi\" ihalesine ait ilan metni ekte bilgilerinize sunulmaktadır. Saygılarımızla, ANKARA SANAYİ ODASI Ek Listesi İhale İlanı.pdf KURUMSAL YAPI Aso'nun Tarihçesi Kalite Politikamız Harç Tarifesi Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programları Organizas",
       "starts_at": "2027-01-06T00:00:00",
       "ends_at": "2027-01-06T02:00:00",
       "venue": "Ankara Sanayi Odası",
@@ -854,7 +760,7 @@
     {
       "id": "693b5ebb475aefdc",
       "title": "ÇİN 5. KUŞAK VE YOL EKONOMİK VE ÇEVRESEL İŞ BİRLİĞİ FORUMU",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ÇİN 5. KUŞAK VE YOL EKONOMİK VE ÇEVRESEL İŞ BİRLİĞİ FORUMU Ana Sayfa Duyurular ÇİN 5. KUŞAK VE YOL EKONOMİK VE ÇEVRESEL İŞ BİRLİĞİ FORUMU 2026-12-14 00:00:00 İşareti : 05/5000-3870 İrtibat: dim@aso.org.tr Sayın Üyemiz, Çin Çevre Federasyonu (All-China Environment Federation – ACEF) tarafından 11 Ocak 2027 tarihinde Çin'in başkenti Pekin'de 5. Kuşak ve Yol Ekonomik ve Çevresel İş Birliği Forumu düzenlenecektir. Yeşil sanayi, çevre teknolojileri, sürdürülebilir enerji ve uluslararası sanayi yatırımları alanlarında iş birliğinin geliştirilmesini amaçlayan foruma, yaklaşık 30 ülkeden diplomatik misyon temsilcilerinin, kamu kurumlarının, uluslararası kuruluşların, yatırımcıların, araştırma kuruluşlarının ve önde gelen firmaların katılımı beklenmektedir. Forum kapsamında, Türk ve Çinli",
+      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı ÇİN 5. KUŞAK VE YOL EKONOMİK VE ÇEVRESEL İŞ BİRLİĞİ FORUMU Ana Sayfa Duyurular ÇİN 5. KUŞAK VE YOL EKONOMİK VE ÇEVRESEL İŞ BİRLİĞİ FORUMU 2026-12-14 00:00:00 İşareti : 05/5000-3870 İrtibat: dim@aso.org.tr Sayın Üyemiz, Çin Çevre Federasyonu (All-China Environment Federation – ACEF) tarafından 11 Ocak 2027 tarihinde Çin'in başkenti Pekin'de 5. Kuşak ve Yol Ekonomik ve Çevresel İş Birliği Forumu düzenlenecektir. Yeşil sanayi, çevre teknolojileri, sürdürülebilir enerji ve uluslararası sanayi yatırımları alanlarında iş birliğinin geliştirilmesini amaçlayan foruma, yaklaşık 30 ülkeden diplomatik misyon temsilcilerinin, kamu kurumlarının, uluslararası kuruluşların, yatırımcıların, araştırma kuruluşlarının ve",
       "starts_at": "2027-01-11T00:00:00",
       "ends_at": "2027-01-11T02:00:00",
       "venue": "Ankara Sanayi Odası",
@@ -1240,7 +1146,7 @@
     {
       "id": "62c16e4d5ba44de2",
       "title": "URC 2027-TALLİNN KONFERANSI HK.",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN URC 2027-TALLİNN KONFERANSI HK. Ana Sayfa Duyurular URC 2027-TALLİNN KONFERANSI HK. 2026-12-17 00:00:00 İşareti : 05/5000-3938 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden (TOBB) gelen yazıda, Ticaret Bakanlığı'nın yazısına atfen, Ukrayna Dayanıklılık ve Yeniden Yapılandırma Konferansı'nın (Ukraine Resilience and Recovery Conference – URC 2027), 28-29 Ocak 2027 tarihlerinde Estonya'nın başkenti Tallinn'de düzenleneceği bildirilmiştir. Söz konusu konferansın, Estonya ve Ukrayna hükümetlerinin ortak organizasyonunda, Kuzey Baltık Sekizlisi (NB8) ülkelerinin (Estonya, Danimarka, Finlandiya, İzlanda, Letonya, Litvanya, Norveç ve İsveç) iş birliğiyle gerçekleştirileceği belirtilmiştir. Konferansa katılım sağlamak isteyen üyelerimiz, https://urc27.org/co",
+      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı URC 2027-TALLİNN KONFERANSI HK. Ana Sayfa Duyurular URC 2027-TALLİNN KONFERANSI HK. 2026-12-17 00:00:00 İşareti : 05/5000-3938 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden (TOBB) gelen yazıda, Ticaret Bakanlığı'nın yazısına atfen, Ukrayna Dayanıklılık ve Yeniden Yapılandırma Konferansı'nın (Ukraine Resilience and Recovery Conference – URC 2027), 28-29 Ocak 2027 tarihlerinde Estonya'nın başkenti Tallinn'de düzenleneceği bildirilmiştir. Söz konusu konferansın, Estonya ve Ukrayna hükümetlerinin ortak organizasyonunda, Kuzey Baltık Sekizlisi (NB8) ülkelerinin (Estonya, Danimarka, Finlandiya, İzlanda, Letonya, Litvanya, Norveç ve İsveç) iş birliğiyle gerçekleştirileceği belir",
       "starts_at": "2027-01-29T00:00:00",
       "ends_at": "2027-01-29T02:00:00",
       "venue": "TOBB",
