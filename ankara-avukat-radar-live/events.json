@@ -1,148 +1,54 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T11:41:45",
-  "event_count": 34,
+  "generated_at": "2026-12-23T11:32:51",
+  "event_count": 36,
   "sources": [
     {
       "name": "Ankara Ticaret Odası",
       "ok": true,
       "events": 0,
-      "ms": 1536
+      "ms": 1259
     },
     {
       "name": "Ankara Barosu",
       "ok": true,
       "events": 0,
-      "ms": 1453
+      "ms": 1331
     },
     {
       "name": "Ankara Kalkınma Ajansı",
       "ok": false,
       "events": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='ankaraka.org.tr', port=443): Max retries exceeded with url: /etkinlikler (Caused by ConnectTimeoutError(<HTTPSConnection(host='ankaraka.org.tr', port=443) at 0x7f651ba903b0>, 'Connection to ankaraka.org.tr timed out. (connect timeout=18)'))",
-      "ms": 18293
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='ankaraka.org.tr', port=443): Max retries exceeded with url: /etkinlikler (Caused by ConnectTimeoutError(<HTTPSConnection(host='ankaraka.org.tr', port=443) at 0x7f82edc84680>, 'Connection to ankaraka.org.tr timed out. (connect timeout=18)'))",
+      "ms": 18482
     },
     {
       "name": "Ankara Sanayi Odası",
       "ok": true,
-      "events": 5,
-      "ms": 8337
+      "events": 8,
+      "ms": 8092
     },
     {
       "name": "Bilkent CYBERPARK",
       "ok": false,
       "events": 0,
       "error": "SSLError: HTTPSConnectionPool(host='www.cyberpark.com.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
-      "ms": 501
+      "ms": 432
     },
     {
       "name": "OSTİM OSB",
       "ok": true,
       "events": 0,
-      "ms": 7816
+      "ms": 7949
     }
   ],
   "events": [
     {
-      "id": "88c18ce4cb50a8f5",
-      "title": "GIDA TEKNOLOJİLERİNDE ÜNİVERSİTE-SANAYİ İŞBİRLİĞİ ÇALIŞTAYI",
-      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı GIDA TEKNOLOJİLERİNDE ÜNİVERSİTE-SANAYİ İŞBİRLİĞİ ÇALIŞTAYI Ana Sayfa Duyurular GIDA TEKNOLOJİLERİNDE ÜNİVERSİTE-SANAYİ İŞBİRLİĞİ ÇALIŞTAYI 2026-12-15 00:00:00 İşareti : 00000013/5000-3893 İrtibat: cevre@aso.org.tr Sayın Üyemiz, TÜBİTAK-TEYDEB Teknoloji Transfer Mekanizmaları Destekleme Grubu (TEMEG) tarafından yürütülen \"Teknoloji Odaklı Sanayi-Üniversite Eşleştirme Projesi\" kapsamında, 22 Aralık 2026 Salı günü \"Gıda Teknolojilerinde Üniversite-Sanayi İşbirliği Çalıştayı\" düzenlenecektir. Çalıştay programında; üniversite-sanayi iş birliğinin Ar-Ge merkezlerinin ulusal ve uluslararası rekabet gücündeki rolü, akademik yaklaşımlar ve proje geliştirme deneyimleri, gıda sektöründeki 1505 başarı hikâyesi ile",
-      "starts_at": "2026-12-22T09:00:00",
-      "ends_at": "2026-12-22T16:30:00",
-      "venue": "Ankara Sanayi Odası",
-      "district": "Ankara",
-      "city": "Ankara",
-      "online": false,
-      "free": true,
-      "organizer": "Ankara Sanayi Odası",
-      "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/post/gida-teknolojilerinde-universite-sanayi-isbirligi-calistayi-8095",
-      "verified": true,
-      "source_confidence": 99,
-      "categories": [
-        "startup",
-        "sanayi",
-        "dış ticaret",
-        "teknoloji",
-        "insan kaynakları"
-      ],
-      "audience": [
-        "startup kurucuları",
-        "sanayiciler",
-        "ihracatçılar",
-        "insan kaynakları profesyonelleri"
-      ],
-      "legal_needs": [
-        "Yatırım sözleşmeleri",
-        "Şirketler hukuku",
-        "Pay sahipleri sözleşmeleri",
-        "KVKK",
-        "Fikri mülkiyet",
-        "Ticaret hukuku",
-        "Sözleşmeler",
-        "İş hukuku",
-        "Tahsilat",
-        "Uluslararası ticaret",
-        "Yazılım sözleşmeleri"
-      ],
-      "networking_score": 90,
-      "decision_maker_score": 94,
-      "professional_development_score": 80,
-      "corporate_opportunity_score": 98
-    },
-    {
-      "id": "4d1099ebab495af4",
-      "title": "TEKNOLOJİ HAMLESİ PROGRAMI – ELEKTRONİK, MAKİNE VE YAPAY ZEKÂ TEKNOLOJİLERİ ÇAĞRISI",
-      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı TEKNOLOJİ HAMLESİ PROGRAMI – ELEKTRONİK, MAKİNE VE YAPAY ZEKÂ TEKNOLOJİLERİ ÇAĞRISI Ana Sayfa Duyurular TEKNOLOJİ HAMLESİ PROGRAMI – ELEKTRONİK, MAKİNE VE YAPAY ZEKÂ TEKNOLOJİLERİ ÇAĞRISI 2026-12-22 14:08:00 İşareti : 12/5000-3981 İrtibat: gym@aso.org.tr Sayın Üyemiz, Sanayi ve Teknoloji Bakanlığı tarafından yürütülen Teknoloji Hamlesi Programı kapsamında, \"Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı\" 9 Aralık 2026 tarihinde başvuruya açılmıştır. Çağrı kapsamında; elektronik, elektrikli teçhizat, makine, ulaşım araçları ve diğer sektörlerden 781 ürün ile Elektronik ve Makine Teknolojileri ve Yeni Nesil Bilgi ve İletişim Teknolojileri başlıkları altındaki 192 yenilikçi teknoloji alanına yöneli",
-      "starts_at": "2026-12-22T14:08:00",
-      "ends_at": "2026-12-22T16:08:00",
-      "venue": "Çevrim içi",
-      "district": "Çevrim içi",
-      "city": "Ankara",
-      "online": true,
-      "free": true,
-      "organizer": "Ankara Sanayi Odası",
-      "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/post/teknoloji-hamlesi-programi-elektronik-makine-ve-yapay-zeka-teknolojileri-cagrisi-8114",
-      "verified": true,
-      "source_confidence": 99,
-      "categories": [
-        "startup",
-        "sanayi",
-        "dış ticaret",
-        "teknoloji",
-        "insan kaynakları"
-      ],
-      "audience": [
-        "startup kurucuları",
-        "sanayiciler",
-        "ihracatçılar",
-        "insan kaynakları profesyonelleri"
-      ],
-      "legal_needs": [
-        "Yatırım sözleşmeleri",
-        "Şirketler hukuku",
-        "Pay sahipleri sözleşmeleri",
-        "KVKK",
-        "Fikri mülkiyet",
-        "Ticaret hukuku",
-        "Sözleşmeler",
-        "İş hukuku",
-        "Tahsilat",
-        "Uluslararası ticaret",
-        "Yazılım sözleşmeleri"
-      ],
-      "networking_score": 90,
-      "decision_maker_score": 94,
-      "professional_development_score": 80,
-      "corporate_opportunity_score": 98
-    },
-    {
-      "id": "919c871de8e8c2a8",
+      "id": "746a528b04442e77",
       "title": "Duyurular",
-      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı Duyurular Ana Sayfa Duyurular DUYURULAR SELECTUSA YATIRIM ZİRVESİ 2027 Devamı 22.12.2026 DUYURULAR TİCARET BAKANI SN. PROF. DR. ÖMER BOLAT'IN LİTVANYA ZİYARETİ HAZIRLIKLARI KAPSAMINDA GÖRÜŞ TALEBİ Devamı 22.12.2026 DUYURULAR TÜRKİYE-NİJER CUMHURİYETİ 1. DÖNEM JETCO TOPLANTISI HK. Devamı 22.12.2026 DUYURULAR TEKNOLOJİ HAMLESİ PROGRAMI – ELEKTRONİK, MAKİNE VE YAPAY ZEKÂ TEKNOLOJİLERİ ÇAĞRISI Devamı 22.12.2026 DUYURULAR KOBİ'LERE YÖNELİK KAYITLI İSTİHDAM HİBE DESTEĞİ Devamı 18.12.2026 DUYURULAR SÜMER HOLDİNG A.Ş. İHALE İLANI — SÜRE UZATIMI Devamı 21.12.2026 DUYURULAR 18 ARALIK 2026 TARİHLİ AKKUYU NGS İHALELERİ Devamı 21.12.2026 DUYURULAR TÜRKİYE-BİRLEŞİK KRALLIK JETCO 9. DÖNEM TOPLANTISI İÇİN GÖRÜŞ TALEBİ",
-      "starts_at": "2026-12-22T22:12:00",
-      "ends_at": "2026-12-23T00:12:00",
+      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı Duyurular Ana Sayfa Duyurular DUYURULAR DSYS HOREKA YÜKÜMLÜLÜKLERİ Devamı 23.12.2026 DUYURULAR TÜRKİYE-KONGO DEMOKRATİK CUMHURİYETİ KEK II. DÖNEM TOPLANTISI GÖRÜŞ TALEBİ Devamı 22.12.2026 DUYURULAR SELECTUSA YATIRIM ZİRVESİ 2027 Devamı 22.12.2026 DUYURULAR TİCARET BAKANI SN. PROF. DR. ÖMER BOLAT'IN LİTVANYA ZİYARETİ HAZIRLIKLARI KAPSAMINDA GÖRÜŞ TALEBİ Devamı 22.12.2026 DUYURULAR TÜRKİYE-NİJER CUMHURİYETİ 1. DÖNEM JETCO TOPLANTISI HK. Devamı 22.12.2026 DUYURULAR TEKNOLOJİ HAMLESİ PROGRAMI – ELEKTRONİK, MAKİNE VE YAPAY ZEKÂ TEKNOLOJİLERİ ÇAĞRISI Devamı 22.12.2026 DUYURULAR KOBİ'LERE YÖNELİK KAYITLI İSTİHDAM HİBE DESTEĞİ Devamı 18.12.2026 DUYURULAR SÜMER HOLDİNG A.Ş. İHALE İLANI — SÜRE UZATIMI Devamı 21.1",
+      "starts_at": "2026-12-23T23:12:00",
+      "ends_at": "2026-12-24T01:12:00",
       "venue": "Ankara Sanayi Odası",
       "district": "Ankara",
       "city": "Ankara",
@@ -188,11 +94,11 @@
       "corporate_opportunity_score": 98
     },
     {
-      "id": "e0ba135a941386aa",
-      "title": "ASO-İLTEK 2026 SONUÇLARI AÇIKLANDI",
-      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı ASO-İLTEK 2026 SONUÇLARI AÇIKLANDI ASO BAŞKANI SEYİT ARDIÇ VE YÖNETİM KURULU ÜYELERİ CUMHURBAŞKANI YARDIMCISI CEVDET YILMAZ’I ZİYARET ETTİ ASO’DA KADIN GİRİŞİMCİLİĞİNDE DÖNÜŞÜM AÇIĞI RAPORU’NUN LANSMANI AİLE VE SOSYAL HİZMETLER BAKANI GÖKTAŞ’IN KATILIMIYLA GERÇEKLEŞTİRİLDİ ASO BAŞKANI SEYİT ARDIÇ, 2025 YILI İL BAZINDA GSYH VERİLERİNİ DEĞERLENDİRDİ: “TÜRKİYE’NİN BÜYÜMESİNİN DÖRTTE BİRİNDEN FAZLASI ANKARA’DAN” ASO 4. HARP LOJİSTİĞİ VE TEDARİK ZİNCİRİ ZİRVESİ 1.600’ÜN ÜZERİNDE ZİYARETÇİYİ AĞIRLADI ASO’NUN 63. KURULUŞ YILINDA SANAYİNİN YILDIZLARINA 26 ÖDÜL ANKARA SANAYİ ODASI BAŞKANI SEYİT ARDIÇ, 2026 YILI ÜÇÜNCÜ ÇEYREK BÜYÜME RAKAMLARINI DEĞERLENDİRDİ ASO BAŞKANI SEYİT ARDIÇ, ABD’NİN YENİ TARİFE ÖNERİSİNİ",
-      "starts_at": "2026-12-22T22:12:00",
-      "ends_at": "2026-12-23T00:12:00",
+      "id": "b36e82af3a6f9324",
+      "title": "ANKARA SANAYİ ODASI YILIN SON MECLİS TOPLANTISINI YAPTI",
+      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı ANKARA SANAYİ ODASI YILIN SON MECLİS TOPLANTISINI YAPTI ASO-İLTEK 2026 SONUÇLARI AÇIKLANDI ASO BAŞKANI SEYİT ARDIÇ VE YÖNETİM KURULU ÜYELERİ CUMHURBAŞKANI YARDIMCISI CEVDET YILMAZ’I ZİYARET ETTİ ASO’DA KADIN GİRİŞİMCİLİĞİNDE DÖNÜŞÜM AÇIĞI RAPORU’NUN LANSMANI AİLE VE SOSYAL HİZMETLER BAKANI GÖKTAŞ’IN KATILIMIYLA GERÇEKLEŞTİRİLDİ ASO BAŞKANI SEYİT ARDIÇ, 2025 YILI İL BAZINDA GSYH VERİLERİNİ DEĞERLENDİRDİ: “TÜRKİYE’NİN BÜYÜMESİNİN DÖRTTE BİRİNDEN FAZLASI ANKARA’DAN” ASO 4. HARP LOJİSTİĞİ VE TEDARİK ZİNCİRİ ZİRVESİ 1.600’ÜN ÜZERİNDE ZİYARETÇİYİ AĞIRLADI ASO’NUN 63. KURULUŞ YILINDA SANAYİNİN YILDIZLARINA 26 ÖDÜL ANKARA SANAYİ ODASI BAŞKANI SEYİT ARDIÇ, 2026 YILI ÜÇÜNCÜ ÇEYREK BÜYÜME RAKAMLARINI DEĞERLENDİRDİ",
+      "starts_at": "2026-12-23T23:12:00",
+      "ends_at": "2026-12-24T01:12:00",
       "venue": "Çevrim içi",
       "district": "Çevrim içi",
       "city": "Ankara",
@@ -236,19 +142,113 @@
       "corporate_opportunity_score": 98
     },
     {
-      "id": "0c53a8e5dafdccf7",
-      "title": "İHRACAT AKADEMİSİ İHRACAT DESTEKLERİ ÇEVRİM İÇİ EĞİTİM PROGRAMI",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN İHRACAT AKADEMİSİ İHRACAT DESTEKLERİ ÇEVRİM İÇİ EĞİTİM PROGRAMI Ana Sayfa Duyurular İHRACAT AKADEMİSİ İHRACAT DESTEKLERİ ÇEVRİM İÇİ EĞİTİM PROGRAMI 2026-12-11 00:00:00 İşareti : 05/5000 -3788 İrtibat: dim@aso.org.tr Sayın Üyemiz, Ticaret Bakanlığı'ndan alınan bir yazıda; • İhracatçıların eğitimine yönelik faaliyetlere kurumsal nitelik kazandırmak, dış ticaret alanında yetişmiş iş gücünün niteliğini artırmak ve üniversitelerin akademik birikiminden azami ölçüde faydalanmak amacıyla Yükseköğretim Kurulu iş birliğinde İhracat Akademisi hayata geçirilmiştir. • Akademi bünyesinde 12-23 Aralık 2026 tarihlerinde çevrim içi İhracat Destekleri Eğitim Programı düzenlenecektir. • Program sonunda 26 Aralık 2026'da çevrim içi ve çoktan seçmeli sınav yapılacak, katılımcılara Ticaret Bakanlığı o",
-      "starts_at": "2026-12-23T00:00:00",
-      "ends_at": "2026-12-23T02:00:00",
-      "venue": "Çevrim içi",
-      "district": "Çevrim içi",
+      "id": "d0c823e261d01def",
+      "title": "TÜRKİYE-KONGO DEMOKRATİK CUMHURİYETİ KEK II. DÖNEM TOPLANTISI GÖRÜŞ TALEBİ",
+      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı TÜRKİYE-KONGO DEMOKRATİK CUMHURİYETİ KEK II. DÖNEM TOPLANTISI GÖRÜŞ TALEBİ Ana Sayfa Duyurular TÜRKİYE-KONGO DEMOKRATİK CUMHURİYETİ KEK II. DÖNEM TOPLANTISI GÖRÜŞ TALEBİ 2026-12-22 00:00:00 İşareti : 05/5000 -3995 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden alınan bir yazıda, Ticaret Bakanlığı'nın yazısına atfen; Türkiye-Kongo Demokratik Cumhuriyeti Karma Ekonomik Komisyonu (KEK) II. Dönem Toplantısı'nın önümüzdeki dönemde Kinşasa'da gerçekleştirilmesinin planlandığı ve toplantı hazırlıklarında kullanılmak üzere güncel bilgi notlarına ihtiyaç duyulduğu belirtilmiştir. Görüş talep edilen başlıklar: Kongo Demokratik Cumhuriyeti ile ticari ve ekonomik ilişkilerin artırılma",
+      "starts_at": "2026-12-24T00:00:00",
+      "ends_at": "2026-12-24T02:00:00",
+      "venue": "TOBB",
+      "district": "Söğütözü",
       "city": "Ankara",
-      "online": true,
+      "online": false,
       "free": true,
       "organizer": "Ankara Sanayi Odası",
       "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/post/ihracat-akademisi-ihracat-destekleri-cevrim-ici-egitim-programi-8085",
+      "source_url": "https://www.aso.org.tr/post/turkiye-kongo-demokratik-cumhuriyeti-kek-ii-donem-toplantisi-gorus-talebi-8118",
+      "verified": true,
+      "source_confidence": 99,
+      "categories": [
+        "startup",
+        "sanayi",
+        "dış ticaret",
+        "teknoloji",
+        "insan kaynakları"
+      ],
+      "audience": [
+        "startup kurucuları",
+        "sanayiciler",
+        "ihracatçılar",
+        "insan kaynakları profesyonelleri"
+      ],
+      "legal_needs": [
+        "Yatırım sözleşmeleri",
+        "Şirketler hukuku",
+        "Pay sahipleri sözleşmeleri",
+        "KVKK",
+        "Fikri mülkiyet",
+        "Ticaret hukuku",
+        "Sözleşmeler",
+        "İş hukuku",
+        "Tahsilat",
+        "Uluslararası ticaret",
+        "Yazılım sözleşmeleri"
+      ],
+      "networking_score": 90,
+      "decision_maker_score": 94,
+      "professional_development_score": 80,
+      "corporate_opportunity_score": 98
+    },
+    {
+      "id": "bf6171140cfe4e6d",
+      "title": "TİCARET BAKANI SN. PROF. DR. ÖMER BOLAT'IN LİTVANYA ZİYARETİ HAZIRLIKLARI KAPSAMINDA GÖRÜŞ TALEBİ",
+      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı TİCARET BAKANI SN. PROF. DR. ÖMER BOLAT'IN LİTVANYA ZİYARETİ HAZIRLIKLARI KAPSAMINDA GÖRÜŞ TALEBİ Ana Sayfa Duyurular TİCARET BAKANI SN. PROF. DR. ÖMER BOLAT'IN LİTVANYA ZİYARETİ HAZIRLIKLARI KAPSAMINDA GÖRÜŞ TALEBİ 2026-12-22 00:00:00 İşareti : 05/5000-3992 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden (TOBB) alınan bir yazıda, Ticaret Bakanlığı'nın yazısına atfen, Avrupa Birliği Konseyi dönem başkanlığının 1 Ocak 2027 tarihi itibarıyla İrlanda'dan Litvanya'ya geçeceği, bu vesileyle Ticaret Bakanımız Sayın Prof. Dr. Ömer Bolat'ın 2027 yılı ocak ayının ilk yarısında Litvanya'ya resmi bir ziyaret gerçekleştirmesinin ve ziyaret kapsamında muhataplarıyla ikili görüşmelerde b",
+      "starts_at": "2026-12-24T00:00:00",
+      "ends_at": "2026-12-24T02:00:00",
+      "venue": "TOBB",
+      "district": "Söğütözü",
+      "city": "Ankara",
+      "online": false,
+      "free": true,
+      "organizer": "Ankara Sanayi Odası",
+      "source_name": "Ankara Sanayi Odası",
+      "source_url": "https://www.aso.org.tr/post/ticaret-bakani-sn-prof-dr-omer-bolat-in-litvanya-ziyareti-hazirliklari-kapsaminda-gorus-talebi-8116",
+      "verified": true,
+      "source_confidence": 99,
+      "categories": [
+        "startup",
+        "sanayi",
+        "dış ticaret",
+        "teknoloji",
+        "insan kaynakları"
+      ],
+      "audience": [
+        "startup kurucuları",
+        "sanayiciler",
+        "ihracatçılar",
+        "insan kaynakları profesyonelleri"
+      ],
+      "legal_needs": [
+        "Yatırım sözleşmeleri",
+        "Şirketler hukuku",
+        "Pay sahipleri sözleşmeleri",
+        "KVKK",
+        "Fikri mülkiyet",
+        "Ticaret hukuku",
+        "Sözleşmeler",
+        "İş hukuku",
+        "Tahsilat",
+        "Uluslararası ticaret",
+        "Yazılım sözleşmeleri"
+      ],
+      "networking_score": 90,
+      "decision_maker_score": 94,
+      "professional_development_score": 80,
+      "corporate_opportunity_score": 98
+    },
+    {
+      "id": "42f10c0b60dabc08",
+      "title": "TÜRKİYE-NİJER CUMHURİYETİ 1. DÖNEM JETCO TOPLANTISI HK.",
+      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı TÜRKİYE-NİJER CUMHURİYETİ 1. DÖNEM JETCO TOPLANTISI HK. Ana Sayfa Duyurular TÜRKİYE-NİJER CUMHURİYETİ 1. DÖNEM JETCO TOPLANTISI HK. 2026-12-22 00:00:00 İşareti : 05/5000-3991 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden (TOBB) alınan bir yazıda, Ticaret Bakanlığı'nın yazısına atfen, Türkiye–Nijer 1. Dönem Ortak Ekonomik ve Ticari Komisyon (JETCO) Toplantısı'nın 11- 12 Ocak 2027 tarihlerinde Niamey'de gerçekleştirilmesinin planlandığı belirtilmekte ve TOBB görüşleri talep edilmektedir. Bu itibarla, konunun ilgili üyelerinize duyurularak, bahse konu toplantının hazırlıklarında kullanılmak üzere Türkiye ile Nijer arasındaki ticari ve ekonomik ilişkilerin artırılmasına yönel",
+      "starts_at": "2026-12-25T00:00:00",
+      "ends_at": "2026-12-25T02:00:00",
+      "venue": "TOBB",
+      "district": "Söğütözü",
+      "city": "Ankara",
+      "online": false,
+      "free": true,
+      "organizer": "Ankara Sanayi Odası",
+      "source_name": "Ankara Sanayi Odası",
+      "source_url": "https://www.aso.org.tr/post/turkiye-nijer-cumhuriyeti-1-donem-jetco-toplantisi-hk-8115",
       "verified": true,
       "source_confidence": 99,
       "categories": [
@@ -1435,6 +1435,102 @@
         "Eser sözleşmeleri"
       ],
       "networking_score": 97,
+      "decision_maker_score": 98,
+      "professional_development_score": 83,
+      "corporate_opportunity_score": 98
+    },
+    {
+      "id": "e40ea730c1097e3a",
+      "title": "TEKNOLOJİ HAMLESİ PROGRAMI – ELEKTRONİK, MAKİNE VE YAPAY ZEKÂ TEKNOLOJİLERİ ÇAĞRISI",
+      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı TEKNOLOJİ HAMLESİ PROGRAMI – ELEKTRONİK, MAKİNE VE YAPAY ZEKÂ TEKNOLOJİLERİ ÇAĞRISI Ana Sayfa Duyurular TEKNOLOJİ HAMLESİ PROGRAMI – ELEKTRONİK, MAKİNE VE YAPAY ZEKÂ TEKNOLOJİLERİ ÇAĞRISI 2026-12-22 14:08:00 İşareti : 12/5000-3981 İrtibat: gym@aso.org.tr Sayın Üyemiz, Sanayi ve Teknoloji Bakanlığı tarafından yürütülen Teknoloji Hamlesi Programı kapsamında, \"Elektronik, Makine ve Yapay Zekâ Teknolojileri Çağrısı\" 9 Aralık 2026 tarihinde başvuruya açılmıştır. Çağrı kapsamında; elektronik, elektrikli teçhizat, makine, ulaşım araçları ve diğer sektörlerden 781 ürün ile Elektronik ve Makine Teknolojileri ve Yeni Nesil Bilgi ve İletişim Teknolojileri başlıkları altındaki 192 yenilikçi teknoloji alanına yöneli",
+      "starts_at": "2027-02-12T14:08:00",
+      "ends_at": "2027-02-12T16:08:00",
+      "venue": "Çevrim içi",
+      "district": "Çevrim içi",
+      "city": "Ankara",
+      "online": true,
+      "free": true,
+      "organizer": "Ankara Sanayi Odası",
+      "source_name": "Ankara Sanayi Odası",
+      "source_url": "https://www.aso.org.tr/post/teknoloji-hamlesi-programi-elektronik-makine-ve-yapay-zeka-teknolojileri-cagrisi-8114",
+      "verified": true,
+      "source_confidence": 99,
+      "categories": [
+        "startup",
+        "sanayi",
+        "dış ticaret",
+        "teknoloji",
+        "insan kaynakları"
+      ],
+      "audience": [
+        "startup kurucuları",
+        "sanayiciler",
+        "ihracatçılar",
+        "insan kaynakları profesyonelleri"
+      ],
+      "legal_needs": [
+        "Yatırım sözleşmeleri",
+        "Şirketler hukuku",
+        "Pay sahipleri sözleşmeleri",
+        "KVKK",
+        "Fikri mülkiyet",
+        "Ticaret hukuku",
+        "Sözleşmeler",
+        "İş hukuku",
+        "Tahsilat",
+        "Uluslararası ticaret",
+        "Yazılım sözleşmeleri"
+      ],
+      "networking_score": 90,
+      "decision_maker_score": 94,
+      "professional_development_score": 80,
+      "corporate_opportunity_score": 98
+    },
+    {
+      "id": "16a59ed1465ab4d5",
+      "title": "SELECTUSA YATIRIM ZİRVESİ 2027",
+      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı SELECTUSA YATIRIM ZİRVESİ 2027 Ana Sayfa Duyurular SELECTUSA YATIRIM ZİRVESİ 2027 2026-12-22 00:00:00 İşareti : 05/5000-3990 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden (TOBB) gelen yazıda, ABD Büyükelçiliği Ticaret Müsteşarlığı'nın e-postasına atfen, ABD Ticaret Bakanlığı tarafından uluslararası firmaların ABD pazarına giriş yapmalarına ve ülkedeki faaliyetlerini büyütmelerine yönelik yürütülen SelectUSA programı çerçevesinde, SelectUSA Yatırım Zirvesi'nin (SelectUSA Investment Summit) 2-5 Mayıs 2027 tarihlerinde Maryland'deki Gaylord National Resort & Convention Center'da düzenleneceği bildirilmiştir. Söz konusu zirve kapsamında eyalet ekonomik kalkınma ajansları ile",
+      "starts_at": "2027-02-19T00:00:00",
+      "ends_at": "2027-02-19T02:00:00",
+      "venue": "TOBB",
+      "district": "Söğütözü",
+      "city": "Ankara",
+      "online": false,
+      "free": true,
+      "organizer": "Ankara Sanayi Odası",
+      "source_name": "Ankara Sanayi Odası",
+      "source_url": "https://www.aso.org.tr/post/selectusa-yatirim-zirvesi-2027-8117",
+      "verified": true,
+      "source_confidence": 99,
+      "categories": [
+        "yatırım",
+        "startup",
+        "sanayi",
+        "dış ticaret",
+        "teknoloji",
+        "insan kaynakları",
+        "networking"
+      ],
+      "audience": [
+        "startup kurucuları",
+        "sanayiciler",
+        "ihracatçılar",
+        "insan kaynakları profesyonelleri"
+      ],
+      "legal_needs": [
+        "Yatırım sözleşmeleri",
+        "Şirketler hukuku",
+        "Pay sahipleri sözleşmeleri",
+        "KVKK",
+        "Fikri mülkiyet",
+        "Ticaret hukuku",
+        "Sözleşmeler",
+        "İş hukuku",
+        "Tahsilat",
+        "Uluslararası ticaret",
+        "Yazılım sözleşmeleri"
+      ],
+      "networking_score": 98,
       "decision_maker_score": 98,
       "professional_development_score": 83,
       "corporate_opportunity_score": 98
