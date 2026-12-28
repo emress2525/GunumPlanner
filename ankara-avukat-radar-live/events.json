@@ -1,62 +1,63 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T11:12:21",
-  "event_count": 32,
+  "generated_at": "2026-12-28T13:15:04",
+  "event_count": 33,
   "sources": [
     {
       "name": "Ankara Ticaret Odası",
-      "ok": true,
+      "ok": false,
       "events": 0,
-      "ms": 1642
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.atonet.org.tr', port=443): Max retries exceeded with url: /EtkinlikArsivi (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.atonet.org.tr', port=443) at 0x7f107a3242f0>, 'Connection to www.atonet.org.tr timed out. (connect timeout=18)'))",
+      "ms": 18269
     },
     {
       "name": "Ankara Barosu",
       "ok": true,
       "events": 0,
-      "ms": 1727
+      "ms": 1902
     },
     {
       "name": "Ankara Kalkınma Ajansı",
       "ok": false,
       "events": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='ankaraka.org.tr', port=443): Max retries exceeded with url: /etkinlikler (Caused by ConnectTimeoutError(<HTTPSConnection(host='ankaraka.org.tr', port=443) at 0x7fe79c56e240>, 'Connection to ankaraka.org.tr timed out. (connect timeout=18)'))",
-      "ms": 18681
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='ankaraka.org.tr', port=443): Max retries exceeded with url: /etkinlikler (Caused by ConnectTimeoutError(<HTTPSConnection(host='ankaraka.org.tr', port=443) at 0x7f1079920110>, 'Connection to ankaraka.org.tr timed out. (connect timeout=18)'))",
+      "ms": 18464
     },
     {
       "name": "Ankara Sanayi Odası",
       "ok": true,
-      "events": 3,
-      "ms": 9857
+      "events": 5,
+      "ms": 8094
     },
     {
       "name": "Bilkent CYBERPARK",
       "ok": false,
       "events": 0,
       "error": "SSLError: HTTPSConnectionPool(host='www.cyberpark.com.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
-      "ms": 571
+      "ms": 480
     },
     {
       "name": "OSTİM OSB",
       "ok": true,
       "events": 0,
-      "ms": 9630
+      "ms": 9054
     }
   ],
   "events": [
     {
-      "id": "bd8d4329d9c431a5",
-      "title": "TÜRKİYE-BİRLEŞİK KRALLIK JETCO 9. DÖNEM TOPLANTISI İÇİN GÖRÜŞ TALEBİ",
-      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı TÜRKİYE-BİRLEŞİK KRALLIK JETCO 9. DÖNEM TOPLANTISI İÇİN GÖRÜŞ TALEBİ Ana Sayfa Duyurular TÜRKİYE-BİRLEŞİK KRALLIK JETCO 9. DÖNEM TOPLANTISI İÇİN GÖRÜŞ TALEBİ 2026-12-21 00:00:00 İşareti : 05/5000-3986 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden (TOBB) gelen yazıda, Ticaret Bakanlığı'nın yazısına atfen, Türkiye-Birleşik Krallık Ortak Ekonomik ve Ticari Komite (JETCO) 9. Toplantısının 2027 yılı başında ülkemizde gerçekleştirilmesinin öngörüldüğü belirtilmiştir. Bu itibarla, bahse konu toplantının hazırlıklarında kullanılmak üzere, Birleşik Krallık ile ticari ve ekonomik ilişkilerin arttırılmasına yönelik iş birliği imkânları, öncelik verilecek sektörler, ticaretin gelişti",
-      "starts_at": "2026-12-28T00:00:00",
-      "ends_at": "2026-12-28T02:00:00",
-      "venue": "TOBB",
-      "district": "Söğütözü",
+      "id": "030b2e8d9641790d",
+      "title": "Duyurular",
+      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı Duyurular Ana Sayfa Duyurular DUYURULAR TÜRKİYE-KATAR JETCO II. DÖNEM TOPLANTISI HK. Devamı 28.12.2026 DUYURULAR ASO-2027 EĞİTİM ANKETİ Devamı 25.12.2026 DUYURULAR MORİTYUS’TA AÇILAN MUHTELİF İHALELER Devamı 25.12.2026 DUYURULAR ÇEVRESEL, SOSYAL VE YÖNETİŞİM FAKTÖRLERİ (ÇSY) KILAVUZU Devamı 25.12.2026 DUYURULAR TS EN ISO 50001 ENERJİ YÖNETİMİ SİSTEMİ TEMEL EĞİTİMİ Devamı 25.12.2026 DUYURULAR AB/SCHENGEN BÖLGESİNE KARAYOLUYLA YAPILAN YOLCU TAŞIMALARI Devamı 24.12.2026 DUYURULAR AB REKABETÇİLİK KONSEYİ REACH GÜNDEMİ Devamı 24.12.2026 DUYURULAR PAKİSTAN ÖZEL EKONOMİK BÖLGE TEKNİK HEYET ZİYARETİ Devamı 23.12.2026 DUYURULAR DSYS HOREKA YÜKÜMLÜLÜKLERİ Devamı 23.12.2026 DUYURULAR TÜRKİYE-KONGO DEMOKRATİK CUMHU",
+      "starts_at": "2026-12-28T23:12:00",
+      "ends_at": "2026-12-29T01:12:00",
+      "venue": "Ankara Sanayi Odası",
+      "district": "Ankara",
       "city": "Ankara",
       "online": false,
       "free": true,
       "organizer": "Ankara Sanayi Odası",
       "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/post/turkiye-birlesik-krallik-jetco-9-donem-toplantisi-icin-gorus-talebi-8109",
+      "source_url": "https://www.aso.org.tr/duyurular",
       "verified": true,
       "source_confidence": 99,
       "categories": [
@@ -88,6 +89,55 @@
       "networking_score": 90,
       "decision_maker_score": 94,
       "professional_development_score": 80,
+      "corporate_opportunity_score": 98
+    },
+    {
+      "id": "719806ac64c39e1e",
+      "title": "ANKARA SANAYİ ODASI BAŞKANI SEYİT ARDIÇ: SAĞLIK ENDÜSTRİLERİ TÜRKİYE’NİN İKİNCİ SAVUNMA HATTIDIR",
+      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı ANKARA SANAYİ ODASI BAŞKANI SEYİT ARDIÇ: SAĞLIK ENDÜSTRİLERİ TÜRKİYE’NİN İKİNCİ SAVUNMA HATTIDIR ANKARA’NIN YENİ OSB’Sİ ASO 4 MAMAK OSB’NİN YÖNETİMİ BELİRLENDİ ASO 8 NO’LU MESLEK KOMİTESİ DESTEĞİYLE MATBAA TEKNOLOJİSİ ÖĞRENCİLERİ POLONYA’DA STAJ YAPTI ASO TEKNİK KOLEJİ’NDE GELECEĞİN OTOMOTİV TEKNOLOJİLERİ İÇİN ATÖLYE ANKARA SANAYİ ODASI YILIN SON MECLİS TOPLANTISINI YAPTI ASO-İLTEK 2026 SONUÇLARI AÇIKLANDI ASO BAŞKANI SEYİT ARDIÇ VE YÖNETİM KURULU ÜYELERİ CUMHURBAŞKANI YARDIMCISI CEVDET YILMAZ’I ZİYARET ETTİ ASO’DA KADIN GİRİŞİMCİLİĞİNDE DÖNÜŞÜM AÇIĞI RAPORU’NUN LANSMANI AİLE VE SOSYAL HİZMETLER BAKANI GÖKTAŞ’IN KATILIMIYLA GERÇEKLEŞTİRİLDİ ASO BAŞKANI SEYİT ARDIÇ, 2025 YILI İL BAZINDA GSYH VERİLERİNİ D",
+      "starts_at": "2026-12-28T23:12:00",
+      "ends_at": "2026-12-29T01:12:00",
+      "venue": "Çevrim içi",
+      "district": "Çevrim içi",
+      "city": "Ankara",
+      "online": true,
+      "free": true,
+      "organizer": "Ankara Sanayi Odası",
+      "source_name": "Ankara Sanayi Odası",
+      "source_url": "https://www.aso.org.tr/",
+      "verified": true,
+      "source_confidence": 99,
+      "categories": [
+        "startup",
+        "sanayi",
+        "dış ticaret",
+        "teknoloji",
+        "sağlık",
+        "insan kaynakları"
+      ],
+      "audience": [
+        "startup kurucuları",
+        "sanayiciler",
+        "ihracatçılar",
+        "insan kaynakları profesyonelleri"
+      ],
+      "legal_needs": [
+        "Yatırım sözleşmeleri",
+        "Şirketler hukuku",
+        "Pay sahipleri sözleşmeleri",
+        "KVKK",
+        "Fikri mülkiyet",
+        "Ticaret hukuku",
+        "Sözleşmeler",
+        "İş hukuku",
+        "Tahsilat",
+        "Uluslararası ticaret",
+        "Yazılım sözleşmeleri",
+        "Sağlık hukuku"
+      ],
+      "networking_score": 97,
+      "decision_maker_score": 98,
+      "professional_development_score": 83,
       "corporate_opportunity_score": 98
     },
     {
