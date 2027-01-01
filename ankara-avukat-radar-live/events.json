@@ -1,194 +1,49 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T12:24:36",
-  "event_count": 34,
+  "generated_at": "2027-01-01T12:53:26",
+  "event_count": 31,
   "sources": [
     {
       "name": "Ankara Ticaret Odası",
       "ok": false,
       "events": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.atonet.org.tr', port=443): Max retries exceeded with url: /EtkinlikArsivi (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.atonet.org.tr', port=443) at 0x7f4d6378a3f0>, 'Connection to www.atonet.org.tr timed out. (connect timeout=18)'))",
-      "ms": 18206
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.atonet.org.tr', port=443): Max retries exceeded with url: /EtkinlikArsivi (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.atonet.org.tr', port=443) at 0x7f62e00f39b0>, 'Connection to www.atonet.org.tr timed out. (connect timeout=18)'))",
+      "ms": 18329
     },
     {
       "name": "Ankara Barosu",
       "ok": true,
       "events": 0,
-      "ms": 1649
+      "ms": 1394
     },
     {
       "name": "Ankara Kalkınma Ajansı",
       "ok": false,
       "events": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='ankaraka.org.tr', port=443): Max retries exceeded with url: /etkinlikler (Caused by ConnectTimeoutError(<HTTPSConnection(host='ankaraka.org.tr', port=443) at 0x7f4d63f71ca0>, 'Connection to ankaraka.org.tr timed out. (connect timeout=18)'))",
-      "ms": 18605
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='ankaraka.org.tr', port=443): Max retries exceeded with url: /etkinlikler (Caused by ConnectTimeoutError(<HTTPSConnection(host='ankaraka.org.tr', port=443) at 0x7f62df73c140>, 'Connection to ankaraka.org.tr timed out. (connect timeout=18)'))",
+      "ms": 18591
     },
     {
       "name": "Ankara Sanayi Odası",
       "ok": true,
-      "events": 6,
-      "ms": 9626
+      "events": 5,
+      "ms": 9324
     },
     {
       "name": "Bilkent CYBERPARK",
       "ok": false,
       "events": 0,
       "error": "SSLError: HTTPSConnectionPool(host='www.cyberpark.com.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
-      "ms": 483
+      "ms": 463
     },
     {
       "name": "OSTİM OSB",
       "ok": true,
       "events": 0,
-      "ms": 7001
+      "ms": 8124
     }
   ],
   "events": [
-    {
-      "id": "82058f51d69b77e0",
-      "title": "Duyurular",
-      "description": "Ankara Sanayi Odası İçeriğe git Sitede ara Ara FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN ASO YouTube hesabı ASO X hesabı ASO Facebook hesabı Duyurular Ana Sayfa Duyurular DUYURULAR İHRACAT BEYANNAMELERİNİN KAPATILMASI Devamı 31.12.2026 DUYURULAR GANA GÜMRÜK İŞLEMLERİ HK. Devamı 31.12.2026 DUYURULAR UNDP İLANLARINA ÜLKEMİZ FİRMALARININ KATILIMI Devamı 30.12.2026 DUYURULAR 4 KISIM 4 KALEM LED PROJEKTÖR ALIMI İHALE İLANI Devamı 30.12.2026 DUYURULAR ALFI CONVEX 2027 FUARI VE İŞ FORUMU/7-9 NİSAN 2027, CAKARTA Devamı 30.12.2026 DUYURULAR SÜRDÜRÜLEBİLİR ÜRÜNLER İÇİN EKO-TASARIM TÜZÜĞÜ (ESPR) — İSTİŞARE TOPLANTILARI Devamı 30.12.2026 DUYURULAR MESLEKİ EĞİTİM VE STAJ UYGULAMALARINDA İŞ SAĞLIĞI VE GÜVENLİĞİ HAKKINDA Devamı 30.12.2026 DUYURULAR ÇEVRESEL ETKİ DEĞERLENDİRMESİ YETERLİK BELGESİ TEBLİĞİ TASLAĞI HAKKINDA GÖRÜŞ TALEBİ Devamı 29.12.2026 DUYURU",
-      "starts_at": "2026-12-31T23:12:00",
-      "ends_at": "2027-01-01T01:12:00",
-      "venue": "Ankara Sanayi Odası",
-      "district": "Ankara",
-      "city": "Ankara",
-      "online": false,
-      "free": true,
-      "organizer": "Ankara Sanayi Odası",
-      "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/duyurular",
-      "verified": true,
-      "source_confidence": 99,
-      "categories": [
-        "startup",
-        "sanayi",
-        "dış ticaret",
-        "teknoloji",
-        "insan kaynakları",
-        "networking"
-      ],
-      "audience": [
-        "startup kurucuları",
-        "sanayiciler",
-        "ihracatçılar",
-        "insan kaynakları profesyonelleri"
-      ],
-      "legal_needs": [
-        "Yatırım sözleşmeleri",
-        "Şirketler hukuku",
-        "Pay sahipleri sözleşmeleri",
-        "KVKK",
-        "Fikri mülkiyet",
-        "Ticaret hukuku",
-        "Sözleşmeler",
-        "İş hukuku",
-        "Tahsilat",
-        "Uluslararası ticaret",
-        "Yazılım sözleşmeleri"
-      ],
-      "networking_score": 98,
-      "decision_maker_score": 94,
-      "professional_development_score": 80,
-      "corporate_opportunity_score": 98
-    },
-    {
-      "id": "e92d1dea1b5937d8",
-      "title": "TÜRKİYE-UKRAYNA SERBEST TİCARET ANLAŞMASI’NIN (STA) UYGULANMASI",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN TÜRKİYE-UKRAYNA SERBEST TİCARET ANLAŞMASI’NIN (STA) UYGULANMASI Ana Sayfa Duyurular TÜRKİYE-UKRAYNA SERBEST TİCARET ANLAŞMASI’NIN (STA) UYGULANMASI 2026-11-25 00:00:00 İşareti : 05/5000-3474 İrtibat: dim@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden (TOBB) gelen bir yazıda, Ticaret Bakanlığının yazısına atfen, Türkiye ile Ukrayna arasında 3 Şubat 2022 tarihinde Kiev'de imzalanan Serbest Ticaret Anlaşması'nın (STA), her iki ülkedeki iç onay süreçlerinin tamamlanmasının ardından 1 Ekim 2026 tarihinde yürürlüğe girdiği bildirilmiştir. Yazıda, söz konusu Anlaşmanın menşe kurallarının, 31 Ekim 2026 tarihli ve 33416 sayılı Resmî Gazete'de yayımlanan ilgili yönetmelik değişikliği ile Pan-Avrupa-Akdeniz Tercihli Menşe Kurallarına ilişkin mevzuat kapsamına alındığı belir",
-      "starts_at": "2027-01-01T00:00:00",
-      "ends_at": "2027-01-01T02:00:00",
-      "venue": "TOBB",
-      "district": "Söğütözü",
-      "city": "Ankara",
-      "online": false,
-      "free": true,
-      "organizer": "Ankara Sanayi Odası",
-      "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/post/turkiye-ukrayna-serbest-ticaret-anlasmasi-nin-sta-uygulanmasi-8027",
-      "verified": true,
-      "source_confidence": 99,
-      "categories": [
-        "startup",
-        "sanayi",
-        "dış ticaret",
-        "teknoloji",
-        "insan kaynakları",
-        "hukuk"
-      ],
-      "audience": [
-        "startup kurucuları",
-        "sanayiciler",
-        "ihracatçılar",
-        "insan kaynakları profesyonelleri"
-      ],
-      "legal_needs": [
-        "Yatırım sözleşmeleri",
-        "Şirketler hukuku",
-        "Pay sahipleri sözleşmeleri",
-        "KVKK",
-        "Fikri mülkiyet",
-        "Ticaret hukuku",
-        "Sözleşmeler",
-        "İş hukuku",
-        "Tahsilat",
-        "Uluslararası ticaret",
-        "Yazılım sözleşmeleri",
-        "Mesleki gelişim",
-        "Uyuşmazlık çözümü"
-      ],
-      "networking_score": 90,
-      "decision_maker_score": 94,
-      "professional_development_score": 88,
-      "corporate_opportunity_score": 98
-    },
-    {
-      "id": "019b7564e47c9ff2",
-      "title": "BİRLEŞİK KRALLIK SINIRDA KARBON DÜZENLEME MEKANİZMASI (BK SKDM) KAPSAM GENİŞLETİLMESİ KAMU İSTİŞARE SÜRECİ",
-      "description": "Ankara Sanayi Odası FİRMA REHBERİ KURUMSAL YAPI ASO'nun Tarihçesi Kalite Politikamız Birim Politikalarımız Üye Memnuniyet Politikası Misyon & Vizyon Stratejik Planlama Faaliyet Raporu & Çalışma Programı Organizasyon Şeması Meclis Başkanlik Divanı Yönetim Kurulu Meclis Üyeleri ve Meslek Komiteleri Disiplin Kurulu İştirakler-Ortaklıklar-İktisadi İşletmeler ASO Logo Etik Komisyon Çalışmaları Bilgi Güvenliği Politikası BİRİMLER Genel Sekreterlik Özel Kalem Müdürlüğü Belge Hizmetleri Müdürlüğü Bilişim Teknolojileri Müdürlüğü Çevre ve İklim Değişikliği Müdürlüğü Girişimcilik ve Yenilikçilik Müdürlüğü İnsan Kaynakları ve İdari Hizmetler Müdürlüğü Mali Yönetim ve İştirakler Müdürlüğü Uluslararası İlişkiler ve Dış Ticaret Müdürlüğü Üye İlişkileri ve Sicil Müdürlüğü HİZMETLER İŞTİRAKLER PROJELER İLETİŞİM EN BİRLEŞİK KRALLIK SINIRDA KARBON DÜZENLEME MEKANİZMASI (BK SKDM) KAPSAM GENİŞLETİLMESİ KAMU İSTİŞARE SÜRECİ Ana Sayfa Duyurular BİRLEŞİK KRALLIK SINIRDA KARBON DÜZENLEME MEKANİZMASI (BK SKDM) KAPSAM GENİŞLETİLMESİ KAMU İSTİŞARE SÜRECİ 2026-11-13 00:00:00 İşareti : 05/5000-3378 İrtibat: cevre@aso.org.tr Sayın Üyemiz, Türkiye Odalar ve Borsalar Birliği'nden (TOBB) alınan bir yazıda, Ticaret Bakanlığı'nın yazısına atfen; Birleşik Krallık Sınırda Karbon Düzenleme Mekanizması'nın (BK SKDM) 1 Ocak 2027 itibarıyla alüminyum, çimento, gübre, hidrojen, demir ve çelik sektörlerinde yürürlüğe girmesinin planlandığı ifade edilmekte ve mekanizmanın rafineri ürünlerini de içerecek şekilde genişletilmesine yönelik kamu istişare sürecinin 28 Ekim 2026 tarihinde başlatıldığı belirtilmektedir. 20 Oc",
-      "starts_at": "2027-01-01T00:00:00",
-      "ends_at": "2027-01-01T02:00:00",
-      "venue": "TOBB",
-      "district": "Söğütözü",
-      "city": "Ankara",
-      "online": false,
-      "free": true,
-      "organizer": "Ankara Sanayi Odası",
-      "source_name": "Ankara Sanayi Odası",
-      "source_url": "https://www.aso.org.tr/post/birlesik-krallik-sinirda-karbon-duzenleme-mekanizmasi-bk-skdm-kapsam-genisletilmesi-kamu-istisare-sureci-8003",
-      "verified": true,
-      "source_confidence": 99,
-      "categories": [
-        "startup",
-        "sanayi",
-        "dış ticaret",
-        "teknoloji",
-        "insan kaynakları"
-      ],
-      "audience": [
-        "startup kurucuları",
-        "sanayiciler",
-        "ihracatçılar",
-        "insan kaynakları profesyonelleri"
-      ],
-      "legal_needs": [
-        "Yatırım sözleşmeleri",
-        "Şirketler hukuku",
-        "Pay sahipleri sözleşmeleri",
-        "KVKK",
-        "Fikri mülkiyet",
-        "Ticaret hukuku",
-        "Sözleşmeler",
-        "İş hukuku",
-        "Tahsilat",
-        "Uluslararası ticaret",
-        "Yazılım sözleşmeleri"
-      ],
-      "networking_score": 90,
-      "decision_maker_score": 94,
-      "professional_development_score": 80,
-      "corporate_opportunity_score": 98
-    },
     {
       "id": "d2bbd4797af6f08c",
       "title": "AB SINIRDA KARBON DÜZENLEME MEKANİZMASI (SKDM) GÜNCEL GELİŞMELER",
